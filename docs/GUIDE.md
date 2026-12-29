@@ -80,5 +80,6 @@ Dans Firestore > **Règles** > **Test des règles**, sans authentification : `ge
 - **Guide des tailles** : les mesures sont au début de la partie « Fiches produits » de `generer.mjs`. Remplacez-les par celles de votre fournisseur.
 - **Assistant du service client** : ses réponses sont dans `assistant.json`. `mots` liste les mots qui déclenchent la réponse (`livr*` accepte livraison, livrer, livré). Les textes `{frais}`, `{delai}` et `{gratuiteDes}` reprennent `site.config.json`.
 - **Règles d'échange et histoire de la marque** : sur la page d'accueil, dans `generer.mjs`, sections `marque` et `echanges`. Si vous changez les règles, changez aussi la réponse `echange` de l'assistant.
+- **Confirmation sur WhatsApp** : après sa commande, le client touche « Oui, je confirme » et WhatsApp s'ouvre avec le message prêt pour la boutique. Dans l'espace gérant, « Demander la confirmation sur WhatsApp » prépare le message dans l'autre sens. Pour répondre automatiquement, activez le message d'accueil dans l'application gratuite WhatsApp Business. Un envoi sans aucun geste demanderait l'API WhatsApp Business de Meta, payante au message.
 - **Numéro WhatsApp** : `contact.whatsapp` dans `site.config.json`. Il est visible par tous les visiteurs. Laissez-le vide pour le retirer.
 - **Stock** : taille par taille, directement dans l'espace gérant.

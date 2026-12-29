@@ -1,6 +1,6 @@
 import base, { demo } from './donnees.js';
 import { gestion } from './config.js';
-import { STATUTS, TAILLES, dh, anomalies, indicateurs, libelle, jourMaroc, bornes } from './logique.js';
+import { STATUTS, TAILLES, dh, anomalies, indicateurs, libelle, jourMaroc, bornes, lienWhatsapp, detailCommande } from './logique.js';
 import { h } from './boutique.js';
 import { suivreProduits, modifier, outils } from './ajouter.js';
 
@@ -42,7 +42,8 @@ function afficherCommandes() {
     <td data-l="Articles">${c.articles.map(a => `${Number(a.quantite)} × ${h(libelle(a))}`).join('<br>')}</td>
     <td data-l="Total" class="nombre">${dh(c.total)}</td>
     <td data-l="Statut">${c.motifs.length ? `<p class="motif">À vérifier : ${c.motifs.join(', ')}</p><button type="button" class="second" data-verifiee="${h(c.numero)}">Marquer vérifiée</button>` : ''}
-      <select data-statut="${h(c.numero)}" aria-label="Statut de ${h(c.numero)}" ${c.statut === 'Annulée' ? 'disabled' : ''}>${STATUTS.map(s => `<option${s === c.statut ? ' selected' : ''}>${s}</option>`).join('')}</select></td></tr>`;
+      <select data-statut="${h(c.numero)}" aria-label="Statut de ${h(c.numero)}" ${c.statut === 'Annulée' ? 'disabled' : ''}>${STATUTS.map(s => `<option${s === c.statut ? ' selected' : ''}>${s}</option>`).join('')}</select>
+      ${c.statut === 'En attente' ? `<p class="demander"><a target="_blank" rel="noopener" href="${h(lienWhatsapp(c.telephone, `Bonjour ${c.client}, ici Dy Rodeo. Nous avons bien reçu votre commande ${c.numero} :\n${detailCommande(c)}\n\nÊtes-vous sûr de vouloir cette commande ? Répondez OUI pour la confirmer ou NON pour l’annuler.`))}">Demander la confirmation sur WhatsApp</a></p>` : ''}</td></tr>`;
   const jours = [...new Set(l.map(c => c.jour))];
   $('commandes').innerHTML = (l.length ? `<table class="tableau"><thead><tr><th>Commande</th><th>Client</th><th>Articles</th><th>Total</th><th>Statut</th></tr></thead>${jours.map(j => { const g = l.filter(c => c.jour === j); return `<tbody><tr class="jour"><th colspan="5" scope="rowgroup">${jourLong(g[0].date)}</th></tr>${g.map(ligne).join('')}</tbody>`; }).join('')}</table>`
     : `<p>${commandes.length ? 'Aucune commande dans cette sélection.' : 'Aucune commande pour l’instant. Elles apparaîtront ici dès leur enregistrement.'}</p>`) + plusAncien(commandes, 'Charger les commandes plus anciennes');

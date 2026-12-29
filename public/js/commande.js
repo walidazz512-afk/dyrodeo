@@ -1,6 +1,6 @@
 import base from './donnees.js';
-import { livraison } from './config.js';
-import { calculer, dh, valider, libelle } from './logique.js';
+import { livraison, whatsapp } from './config.js';
+import { calculer, dh, valider, libelle, lienWhatsapp, detailCommande } from './logique.js';
 import { lirePanier, ecrirePanier, lignes, h } from './boutique.js';
 
 const $ = id => document.getElementById(id);
@@ -44,7 +44,11 @@ $('formulaire').addEventListener('submit', async ev => {
     $('zone-commande').innerHTML = `<div class="merci"><h1 tabindex="-1" id="merci">Commande enregistrée</h1>
       <p>Merci ${h(c.client)}. Votre numéro de commande est <strong>${c.numero}</strong>.</p>
       <p>Vous paierez <strong>${dh(c.total)}</strong> à la réception, sous ${h(livraison.delai)}. Le gérant vous contactera au ${h(c.telephone)}${c.email ? ` et vous recevrez un récapitulatif à ${h(c.email)}` : ''}.</p>
-      <a class="bouton" href="${racineAccueil()}">Retour à la boutique</a></div>`;
+      ${whatsapp ? `<div class="confirmer"><h2>Dernière étape : confirmez votre commande</h2>
+        <p>Êtes-vous sûr de vouloir cette commande ? WhatsApp s’ouvre avec un message déjà écrit : touchez simplement « Envoyer ».</p>
+        <div class="aide-sujets"><a class="bouton" target="_blank" rel="noopener" href="${h(lienWhatsapp(whatsapp, `Bonjour Dy Rodeo, OUI, je confirme ma commande ${c.numero}.\n${detailCommande(c)}`))}">Oui, je confirme sur WhatsApp</a>
+        <a class="second aide-lien" target="_blank" rel="noopener" href="${h(lienWhatsapp(whatsapp, `Bonjour Dy Rodeo, NON, je veux annuler ma commande ${c.numero}.`))}">Non, je veux annuler</a></div></div>` : ''}
+      <p><a href="${racineAccueil()}">Retour à la boutique</a></p></div>`;
     $('merci').focus(); scrollTo(0, 0);
   } catch (err) {
     console.error(err);

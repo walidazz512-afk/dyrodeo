@@ -15,6 +15,10 @@ export const ajuster = (tailles, q, signe) => ({ ...tailles, ...Object.fromEntri
 export const identifiant = s => String(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60);
 export const dh = n => `${Number(n).toLocaleString('fr-FR', { maximumFractionDigits: 2 })} DH`;
 
+// Lien qui ouvre WhatsApp avec un message prêt : la personne n'a plus qu'à toucher « Envoyer ».
+export const lienWhatsapp = (numero, texte) => `https://wa.me/${String(numero).replace(/\D/g, '')}?text=${encodeURIComponent(texte)}`;
+export const detailCommande = c => [...c.articles.map(a => `- ${a.quantite} × ${libelle(a)}`), `Total à la réception : ${dh(c.total)}`].join('\n').replace(/[\u00a0\u202f]/g, ' ');
+
 export function calculer(articles) {
   const sousTotal = articles.reduce((s, a) => s + a.prix * a.quantite, 0);
   const frais = sousTotal === 0 || sousTotal >= livraison.gratuiteDes ? 0 : livraison.frais;
