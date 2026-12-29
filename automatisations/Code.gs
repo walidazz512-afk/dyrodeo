@@ -7,10 +7,12 @@
  *  4. Message client       : question laissée dans la discussion → alerte au gérant.
  *  5. Rapport hebdomadaire : lundi vers 8 h → ventes, panier moyen, top 3.
  *
- * Installation : voir docs/GUIDE.md, étape 6.
- * Propriétés du script : EMAIL_GERANT, COMPTE_SERVICE (contenu du fichier JSON),
- * et, si vous voulez Telegram : TELEGRAM_JETON, TELEGRAM_DISCUSSION.
+ * Installation : voir docs/GUIDE.md, étape 6. Aucune clé secrète : le script agit avec
+ * les droits du compte Google qui l'installe, propriétaire du projet Firebase.
+ * Propriétés du script, toutes facultatives : EMAIL_GERANT (sinon, le compte qui installe),
+ * TELEGRAM_JETON et TELEGRAM_DISCUSSION.
  */
+const PROJET_FIREBASE = 'dyrodeo-cc8fe';
 const SEUIL_STOCK = 5;
 const TAILLES = ['S', 'M', 'L', 'XL', 'iPhone 15', 'iPhone 16', 'Galaxy S24', 'Galaxy S25', 'Unique'];
 const MONTANT_ELEVE = 1500;
@@ -62,7 +64,7 @@ function alerterStocks_() {
 // ---------- 2 et 3. Nouvelles commandes ----------
 function traiterNouvellesCommandes_() {
   const commandes = lister_('commandes');
-  commandes.filter(c => !c.traitee).forEach(c => {
+  commandes.filter(c => !c.traitee && c.statut !== 'Annulée').forEach(c => {
     // Marquée avant l'envoi : en cas de panne, mieux vaut un message manquant que des doublons.
     const motifs = motifsAVerifier_(c, commandes);
     modifier_('commandes', c.id, { traitee: true, aVerifier: motifs.length > 0 });
@@ -133,7 +135,7 @@ function resume_(c) {
 
 function prevenirGerant_(sujet, texte) {
   const p = PropertiesService.getScriptProperties();
-  MailApp.sendEmail({ to: p.getProperty('EMAIL_GERANT'), subject: `[Dy Rodeo] ${sujet}`, body: texte });
+  MailApp.sendEmail({ to: p.getProperty('EMAIL_GERANT') || Session.getEffectiveUser().getEmail(), subject: `[Dy Rodeo] ${sujet}`, body: texte });
   const jeton = p.getProperty('TELEGRAM_JETON'), discussion = p.getProperty('TELEGRAM_DISCUSSION');
   if (jeton && discussion) {
     UrlFetchApp.fetch(`https://api.telegram.org/bot${jeton}/sendMessage`, { method: 'post', contentType: 'application/json', payload: JSON.stringify({ chat_id: discussion, text: `${sujet}\n\n${texte}` }), muteHttpExceptions: true });
@@ -144,24 +146,10 @@ const libelle_ = a => (a.taille === 'Unique' ? a.nom : a.taille.length > 2 ? `${
 const html_ = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
 // ---------- Accès à Firestore ----------
-function compte_() { return JSON.parse(PropertiesService.getScriptProperties().getProperty('COMPTE_SERVICE')); }
-
-function jeton_() {
-  const cache = CacheService.getScriptCache(), connu = cache.get('jeton');
-  if (connu) return connu;
-  const cs = compte_(), t = Math.floor(Date.now() / 1000);
-  const b64 = x => Utilities.base64EncodeWebSafe(x).replace(/=+$/, '');
-  const aSigner = `${b64(JSON.stringify({ alg: 'RS256', typ: 'JWT' }))}.${b64(JSON.stringify({ iss: cs.client_email, scope: 'https://www.googleapis.com/auth/datastore', aud: 'https://oauth2.googleapis.com/token', iat: t, exp: t + 3600 }))}`;
-  const assertion = `${aSigner}.${b64(Utilities.computeRsaSha256Signature(aSigner, cs.private_key))}`;
-  const rep = UrlFetchApp.fetch('https://oauth2.googleapis.com/token', { method: 'post', payload: { grant_type: 'urn:ietf:params:oauth:grant-type:jwt-bearer', assertion } });
-  const jeton = JSON.parse(rep.getContentText()).access_token;
-  cache.put('jeton', jeton, 3000);
-  return jeton;
-}
-
 function appeler_(chemin, options) {
-  const url = `https://firestore.googleapis.com/v1/projects/${compte_().project_id}/databases/(default)/documents/${chemin}`;
-  return JSON.parse(UrlFetchApp.fetch(url, Object.assign({ headers: { Authorization: `Bearer ${jeton_()}` } }, options)).getContentText());
+  const url = `https://firestore.googleapis.com/v1/projects/${PROJET_FIREBASE}/databases/(default)/documents/${chemin}`;
+  const headers = { Authorization: `Bearer ${ScriptApp.getOAuthToken()}`, 'X-Goog-User-Project': PROJET_FIREBASE };
+  return JSON.parse(UrlFetchApp.fetch(url, Object.assign({ headers }, options)).getContentText());
 }
 
 function lister_(collection) {

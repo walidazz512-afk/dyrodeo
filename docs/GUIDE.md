@@ -57,19 +57,15 @@ Contrôle utile : <https://search.google.com/test/rich-results> doit reconnaîtr
 
 ## 6. Activer les automatisations
 
-1. Firebase > **Paramètres du projet** > **Comptes de service** > **Générer une nouvelle clé privée**. Ce fichier donne un accès complet à la base : **ne le mettez jamais sur GitHub** et ne l'envoyez à personne.
-2. Sur <https://script.google.com>, créez un projet et collez-y `automatisations/Code.gs`.
-3. **Paramètres du projet** > **Propriétés du script**, ajoutez :
+Utilisez le compte Google propriétaire du projet Firebase : le script agit avec ses droits, sans clé secrète.
 
-| Propriété | Valeur |
-|---|---|
-| `EMAIL_GERANT` | l'adresse qui reçoit les alertes |
-| `COMPTE_SERVICE` | tout le contenu du fichier JSON |
-| `TELEGRAM_JETON`, `TELEGRAM_DISCUSSION` | facultatif, pour recevoir aussi les alertes sur Telegram |
+1. Sur <https://script.google.com>, créez un projet et collez-y `automatisations/Code.gs`. Vérifiez `PROJET_FIREBASE` en haut du fichier.
+2. **Paramètres du projet** > cochez l'affichage du fichier manifeste `appsscript.json`, puis collez-y `automatisations/appsscript.json`.
+3. Choisissez la fonction `installer`, cliquez sur **Exécuter** et acceptez les autorisations. Le hoodie zippé Shérif bleu roi (3 en stock, taille XL épuisée) déclenche aussitôt une première alerte.
+4. Passez une commande avec votre e-mail : la confirmation arrive en 5 minutes au plus.
+5. Pour montrer le rapport sans attendre lundi, exécutez `rapportHebdomadaire`.
 
-4. Choisissez la fonction `installer`, cliquez sur **Exécuter** et acceptez les autorisations. Le hoodie zippé Shérif bleu roi (3 en stock, taille XL épuisée) déclenche aussitôt une première alerte.
-5. Passez une commande avec votre e-mail : la confirmation arrive en 5 minutes au plus.
-6. Pour montrer le rapport sans attendre lundi, exécutez `rapportHebdomadaire`.
+Les alertes vont au compte qui installe le script. Pour une autre adresse, ajoutez la propriété de script `EMAIL_GERANT`. Pour Telegram, ajoutez `TELEGRAM_JETON` et `TELEGRAM_DISCUSSION`.
 
 ## Vérifier la sécurité
 
