@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="fr" data-racine="/" data-suffixe="">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Collection | Dy Rodeo</title>
+<meta name="description" content="Une collection de la boutique Dy Rodeo.">
+<meta name="robots" content="noindex">
+<meta name="google-site-verification" content="zc-y0w4CFiEhczp1JgC1QoyH4SJ8BjheWqLx6y3qMCg">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Dy Rodeo">
+<meta property="og:title" content="Collection | Dy Rodeo">
+<meta property="og:description" content="Une collection de la boutique Dy Rodeo.">
+<meta property="og:image" content="https://dyrodeo.pages.dev/img/partage.png">
+<meta property="og:locale" content="fr_MA">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/polices/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/style.css">
+
+</head>
+<body>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<p class="bandeau">Livraison offerte dès 500 DH. Paiement à la réception.</p>
+<header class="entete">
+  <a class="marque" href="/" aria-label="Dy Rodeo, accueil">DY RODEO</a>
+  <nav aria-label="Navigation principale"><a href="/collection-privee">Collection privée</a><a href="/nouvelle-collection">Nouvelle collection</a></nav>
+  <button class="bouton-panier" id="ouvrir-panier" type="button" aria-haspopup="dialog">Panier <span id="compteur" class="compteur">0</span></button>
+</header>
+<main id="contenu">
+<div id="zone-selection"><p class="cadre texte">Chargement de la collection…</p></div>
+</main>
+<footer class="pied">
+  <div class="pied-grille">
+    <div><p class="marque">DY RODEO</p><p>Vêtements et accessoires western.<br>Livrés partout au Maroc.</p></div>
+    <div><h2>Boutique</h2><ul id="pied-collections"><li><a href="/collection-privee">Collection privée</a></li><li><a href="/nouvelle-collection">Nouvelle collection</a></li></ul></div>
+    <div><h2>Aide</h2><ul>
+      <li><a href="/#marque">La marque</a></li>
+      <li><a href="/#livraison">Livraison et paiement</a></li>
+      <li><a href="/#echanges">Échanges et retours</a></li>
+      <li><a href="/#service-client" data-discuter>Service client</a></li>
+      <li><a href="/confidentialite">Données personnelles</a></li>
+      
+      <li><a href="https://wa.me/212658205607">WhatsApp</a></li>
+      <li><a href="/gerant" rel="nofollow">Espace gérant</a></li>
+    </ul></div>
+  </div>
+  <p class="avis-demo" id="avis-demo" hidden>Mode démonstration : les commandes restent dans ce navigateur.</p>
+</footer>
+<dialog id="panier" class="panier" aria-labelledby="titre-panier">
+  <div class="panier-tete"><h2 id="titre-panier">Votre panier</h2><button type="button" class="lien" id="fermer-panier">Fermer</button></div>
+  <div id="panier-contenu"></div>
+</dialog>
+<p id="annonce" class="annonce" role="status"></p>
+<script type="module" src="/js/boutique.js"></script>
+<script type="module" src="/js/discussion.js"></script>
+
+</body>
+</html>

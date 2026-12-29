@@ -33,7 +33,7 @@
   <div class="section-tete">
     <div class="filtres" role="group" aria-label="Filtrer par rayon"><button type="button" data-filtre="" aria-pressed="true">Tout</button><button type="button" data-filtre="Hoodies" data-ancre="hoodies" aria-pressed="false">Hoodies</button><button type="button" data-filtre="T-shirts" data-ancre="t-shirts" aria-pressed="false">T-shirts</button><button type="button" data-filtre="Survêtements" data-ancre="survetements" aria-pressed="false">Survêtements</button><button type="button" data-filtre="Jeans et joggings" data-ancre="jeans-et-joggings" aria-pressed="false">Jeans et joggings</button><button type="button" data-filtre="Classiques" data-ancre="classiques" aria-pressed="false">Classiques</button><button type="button" data-filtre="Casquettes et bonnets" data-ancre="casquettes-et-bonnets" aria-pressed="false">Casquettes et bonnets</button><button type="button" data-filtre="Accessoires" data-ancre="accessoires" aria-pressed="false">Accessoires</button><button type="button" data-filtre="Sous-vêtements" data-ancre="sous-vetements" aria-pressed="false">Sous-vêtements</button></div>
     <label class="tri">Trier <select id="tri"><option value="">Sélection</option><option value="croissant">Prix croissant</option><option value="decroissant">Prix décroissant</option></select></label></div>
-  <ul class="grille" id="grille"><li class="carte" data-produit="hoodie-lasso-noir" data-categorie="Hoodies" data-prix="349">
+  <ul class="grille" id="grille" data-collection="collection-privee"><li class="carte" data-produit="hoodie-lasso-noir" data-categorie="Hoodies" data-prix="349">
   <a class="carte-photo" href="/produits/hoodie-lasso-noir" tabindex="-1" aria-hidden="true"><img src="/img/hoodie-lasso-noir-960.webp" srcset="/img/hoodie-lasso-noir-480.webp 480w, /img/hoodie-lasso-noir-960.webp 960w" sizes="(max-width:760px) 50vw, 33vw" alt="Hoodie Lasso noir avec un lasso imprimé autour du nom Dy Rodeo" width="960" height="1200" loading="lazy"><img class="survol" src="/img/hoodie-lasso-noir-detail-960.webp" srcset="/img/hoodie-lasso-noir-detail-480.webp 480w, /img/hoodie-lasso-noir-detail-960.webp 960w" sizes="(max-width:760px) 50vw, 33vw" alt="Hoodie Lasso noir, gros plan" width="960" height="1200" loading="lazy"></a>
   <div class="carte-ligne"><h3><a href="/produits/hoodie-lasso-noir">Hoodie Lasso</a></h3><p class="prix" data-champ="prix">349 DH</p></div>
   <p class="format"><span data-champ="couleur">Noir</span></p>
@@ -270,7 +270,7 @@
 <footer class="pied">
   <div class="pied-grille">
     <div><p class="marque">DY RODEO</p><p>Vêtements et accessoires western.<br>Livrés partout au Maroc.</p></div>
-    <div><h2>Boutique</h2><ul><li><a href="/collection-privee">Collection privée</a></li><li><a href="/nouvelle-collection">Nouvelle collection</a></li></ul></div>
+    <div><h2>Boutique</h2><ul id="pied-collections"><li><a href="/collection-privee">Collection privée</a></li><li><a href="/nouvelle-collection">Nouvelle collection</a></li></ul></div>
     <div><h2>Aide</h2><ul>
       <li><a href="/#marque">La marque</a></li>
       <li><a href="/#livraison">Livraison et paiement</a></li>

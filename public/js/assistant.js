@@ -98,7 +98,7 @@ function chercher(brut, q, produits, courant) {
   if (l.length === 1) return { texte: [...avant, phrase(l[0], taille === 'absente' ? null : taille)].join(' '), ids: [l[0].id] };
   if (modeles.length === 1) return { texte: [...avant, `${l[0].nom.slice(0, l[0].nom.length - l[0].couleur.length).trim()} : ${dh(l[0].prix)}. ${l.length} couleurs disponibles${taille && taille !== 'absente' ? ` ${taille.length > 2 ? 'pour' : 'en'} ${enTaille(taille)}` : ''}.`].join(' '), ids: l.slice(0, 4).map(p => p.id) };
   const un = modeles.map(m => l.find(p => p.modele === m)), vus = un.slice(0, 3);
-  const lieux = [...new Map(un.map(p => [`${p.collection}#${ancre(p.categorie)}`, p])).entries()].slice(0, 3);
+  const lieux = [...new Map(un.filter(p => !p.collectionNom).map(p => [`${p.collection}#${ancre(p.categorie)}`, p])).entries()].slice(0, 3);
   return {
     texte: [...avant, un.length > 3 ? `J’ai trouvé ${un.length} modèles. En voici trois.` : `J’ai trouvé ${un.length} modèles.`].join(' '), ids: vus.map(p => p.id),
     liens: un.length > 3 ? lieux.map(([page, p]) => [`${p.categorie}, ${p.collection === 'collection-privee' ? 'Collection privée' : 'Nouvelle collection'}`, page]) : [],

@@ -42,7 +42,7 @@ async function baseFirebase() {
   };
   return {
     ecouterProduits: (f, err) => fs.onSnapshot(fs.collection(db, 'produits'), s => f(s.docs.map(d => ({ ...d.data(), id: d.id }))), err),
-    ecouterCommandes: (f, err) => fs.onSnapshot(fs.query(fs.collection(db, 'commandes'), fs.orderBy('date', 'desc'), fs.limit(300)), s => f(s.docs.map(enCommande)), err),
+    ecouterCommandes: (f, err, nombre = 300) => fs.onSnapshot(fs.query(fs.collection(db, 'commandes'), fs.orderBy('date', 'desc'), fs.limit(nombre)), s => f(s.docs.map(enCommande)), err),
     // Commande et stock sont écrits ensemble : soit tout passe, soit rien.
     async commander(panier, client) {
       const numero = numeroCommande();
@@ -56,8 +56,11 @@ async function baseFirebase() {
       });
     },
     envoyerMessage: m => fs.addDoc(fs.collection(db, 'messages'), { ...m, traite: false, date: fs.serverTimestamp() }),
-    ecouterMessages: (f, err) => fs.onSnapshot(fs.query(fs.collection(db, 'messages'), fs.orderBy('date', 'desc'), fs.limit(100)), s => f(s.docs.map(d => { const v = d.data({ serverTimestamps: 'estimate' }); return { ...v, id: d.id, date: v.date.toDate() }; })), err),
-    marquerTraite: id => fs.updateDoc(fs.doc(db, 'messages', id), { traite: true }),
+    ecouterMessages: (f, err, nombre = 100) => fs.onSnapshot(fs.query(fs.collection(db, 'messages'), fs.orderBy('date', 'desc'), fs.limit(nombre)), s => f(s.docs.map(d => { const v = d.data({ serverTimestamps: 'estimate' }); return { ...v, id: d.id, date: v.date.toDate(), traiteLe: v.traiteLe?.toDate() || null }; })), err),
+    marquerTraite: (id, traite = true) => fs.updateDoc(fs.doc(db, 'messages', id), { traite, traiteLe: traite ? fs.serverTimestamp() : null }),
+    ajouterProduit: ({ id, ...p }) => fs.setDoc(refP(id), p),
+    modifierProduit: (id, p) => fs.updateDoc(refP(id), p),
+    retirerProduit: id => fs.deleteDoc(refP(id)),
     async changerStatut(numero, statut) {
       await fs.runTransaction(db, async t => {
         const c = (await t.get(refC(numero))).data();
@@ -93,12 +96,12 @@ async function baseDemo() {
   const neuf = () => ({ produits: structuredClone(catalogue), commandes: [], messages: [] });
   const lire = () => { try { const t = localStorage.getItem(CLE); if (t) return JSON.parse(t); } catch { /* stockage indisponible */ } return memoire || neuf(); };
   const abonnes = { produits: [], commandes: [], messages: [] };
-  const revive = c => ({ ...c, date: new Date(c.date), dateExpedition: c.dateExpedition ? new Date(c.dateExpedition) : null });
+  const revive = c => ({ ...c, date: new Date(c.date), dateExpedition: c.dateExpedition ? new Date(c.dateExpedition) : null, traiteLe: c.traiteLe ? new Date(c.traiteLe) : null });
   const vue = (b, k) => (k === 'produits' ? b.produits : b[k].map(revive).sort((x, y) => y.date - x.date));
   const prevenir = b => { for (const k in abonnes) abonnes[k].forEach(f => f(vue(b, k))); };
   const modifier = fn => { const b = lire(); const r = fn(b); memoire = b; try { localStorage.setItem(CLE, JSON.stringify(b)); } catch { /* reste en mémoire */ } prevenir(b); return r; };
   addEventListener('storage', ev => { if (ev.key === CLE) prevenir(lire()); });
-  const abonner = (k, f) => { abonnes[k].push(f); f(vue(lire(), k)); };
+  const abonner = (k, f) => { abonnes[k].push(f); f(vue(lire(), k)); return () => { abonnes[k] = abonnes[k].filter(x => x !== f); }; };
   const passer = (b, panier, client, extra = {}) => {
     const c = { ...construire(panier, client, id => b.produits.find(p => p.id === id)), numero: numeroCommande(), date: new Date().toISOString(), ...extra };
     for (const [id, q] of Object.entries(c.quantites)) { const p = b.produits.find(x => x.id === id); Object.assign(p, niveaux(p.tailles, q, -1)); }
@@ -109,12 +112,15 @@ async function baseDemo() {
     ecouterCommandes: f => abonner('commandes', f),
     ecouterMessages: f => abonner('messages', f),
     envoyerMessage: async m => modifier(b => { b.messages.push({ ...m, id: crypto.randomUUID(), traite: false, date: new Date().toISOString() }); }),
-    marquerTraite: async id => modifier(b => { b.messages.find(m => m.id === id).traite = true; }),
+    marquerTraite: async (id, traite = true) => modifier(b => { Object.assign(b.messages.find(m => m.id === id), { traite, traiteLe: traite ? new Date().toISOString() : null }); }),
+    ajouterProduit: async p => modifier(b => { b.produits.push(p); }),
+    modifierProduit: async (id, p) => modifier(b => { Object.assign(b.produits.find(x => x.id === id), p); }),
+    retirerProduit: async id => modifier(b => { b.produits = b.produits.filter(p => p.id !== id); }),
     commander: async (panier, client) => modifier(b => passer(b, panier, client)),
     changerStatut: async (numero, statut) => modifier(b => {
       const c = b.commandes.find(x => x.numero === numero);
       if (c.statut === 'Annulée' || c.statut === statut) return;
-      if (statut === 'Annulée') for (const [id, q] of Object.entries(c.quantites)) { const p = b.produits.find(x => x.id === id); Object.assign(p, niveaux(p.tailles, q, 1)); }
+      if (statut === 'Annulée') for (const [id, q] of Object.entries(c.quantites)) { const p = b.produits.find(x => x.id === id); if (p) Object.assign(p, niveaux(p.tailles, q, 1)); }
       if (statut === 'Expédiée') c.dateExpedition = new Date().toISOString();
       c.statut = statut;
     }),

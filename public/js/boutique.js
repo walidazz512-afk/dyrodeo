@@ -2,21 +2,24 @@
 import base, { demo } from './donnees.js';
 import { catalogue, livraison, gestion } from './config.js';
 import { calculer, dh, cle, decouper, libelle } from './logique.js';
+import { afficherAjouts } from './ajouts.js';
 
 const $ = id => document.getElementById(id);
 const { racine, suffixe } = document.documentElement.dataset;
 export const lienPage = n => `${racine}${n}${suffixe}`;
 // Petite photo d'un article, dans le panier et dans la discussion.
-export const photo = x => `<img src="${racine}img/${x.id}-480.webp" alt="" width="80" height="100">`;
+export const photo = x => `<img src="${x.ajoute ? h(x.image) : `${racine}img/${x.id}-480.webp`}" alt="" width="80" height="100">`;
 export const h = s => String(s).replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
 
 const CLE = 'dyrodeo-panier-tailles';
 let enMemoire = {};
 export let produits = catalogue;
+let charge = false;   // vrai dès que la base a répondu
+const connu = l => { const { id, taille } = decouper(l), p = produits.find(x => x.id === id) || catalogue.find(x => x.id === id); return p ? taille in p.tailles : !charge; };
 export function lirePanier() {
   let p = enMemoire;
   try { p = JSON.parse(localStorage.getItem(CLE)) || {}; } catch { /* stockage indisponible */ }
-  return Object.fromEntries(Object.entries(p).filter(([l, q]) => catalogue.some(x => x.id === decouper(l).id && decouper(l).taille in x.tailles) && Number.isInteger(q) && q > 0));
+  return Object.fromEntries(Object.entries(p).filter(([l, q]) => connu(l) && Number.isInteger(q) && q > 0));
 }
 export function ecrirePanier(p) {
   enMemoire = p;
@@ -27,7 +30,7 @@ export function ecrirePanier(p) {
 export const lignes = () => Object.entries(lirePanier()).map(([ligne, quantite]) => {
   const { id, taille } = decouper(ligne), p = produits.find(x => x.id === id);
   return { ...(p || catalogue.find(x => x.id === id)), ligne, taille, stock: p?.tailles[taille] ?? 0, quantite };
-});
+}).filter(x => x.id);
 
 function annoncer(t) { const a = $('annonce'); a.textContent = t; a.classList.add('visible'); clearTimeout(annoncer.t); annoncer.t = setTimeout(() => a.classList.remove('visible'), 2600); }
 
@@ -110,7 +113,7 @@ function suivreAncre() {
 }
 addEventListener('hashchange', suivreAncre);
 suivreAncre();
-document.querySelector('.tailles')?.addEventListener('change', () => { $('e-taille').textContent = ''; etatTaille(); });
+document.addEventListener('change', ev => { if (ev.target.name !== 'taille') return; $('e-taille').textContent = ''; etatTaille(); });
 
 document.addEventListener('click', ev => {
   const b = ev.target.closest('button');
@@ -135,9 +138,21 @@ $('ouvrir-panier').onclick = () => $('panier').showModal();
 $('fermer-panier').onclick = () => $('panier').close();
 $('panier').onclick = ev => { if (ev.target === $('panier')) $('panier').close(); };
 if ($('tri')) {
-  const ordre = [...document.querySelectorAll('#grille .carte')];
-  $('tri').onchange = ({ target: { value: v } }) => $('grille').append(...(v ? [...ordre].sort((a, b) => (a.dataset.prix - b.dataset.prix) * (v === 'croissant' ? 1 : -1)) : ordre));
+  const fixes = [...document.querySelectorAll('#grille .carte')];
+  $('tri').onchange = trier;
+  trier.ordre = () => [...document.querySelectorAll('#grille [data-ajout]')].sort((a, b) => a.dataset.rang - b.dataset.rang).concat(fixes);
+}
+function trier() {
+  const v = $('tri').value, ordre = trier.ordre();
+  $('grille').append(...(v ? [...ordre].sort((a, b) => (a.dataset.prix - b.dataset.prix) * (v === 'croissant' ? 1 : -1)) : ordre));
+}
+// Les cartes ajoutées suivent le filtre et le tri déjà choisis.
+function placerAjouts() {
+  if (!afficherAjouts(produits) || !$('tri')) return;
+  document.querySelectorAll('#grille [data-ajout]').forEach((c, i) => { c.dataset.rang = i; });
+  filtrer(document.querySelector('[data-filtre][aria-pressed=true]'));
+  if ($('tri').value) trier();
 }
 $('avis-demo').hidden = !demo;
 afficherPanier();
-base.ecouterProduits(l => { if (!l.length) return; produits = l; afficherProduits(); afficherPanier(); dispatchEvent(new Event('panier')); }, err => { console.error(err); afficherProduits(); });
+base.ecouterProduits(l => { if (!l.length) return; produits = l; charge = true; placerAjouts(); afficherProduits(); afficherPanier(); dispatchEvent(new Event('panier')); }, err => { console.error(err); afficherProduits(); });

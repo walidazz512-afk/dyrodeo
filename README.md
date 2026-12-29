@@ -3,7 +3,7 @@
 Boutique en ligne et outil de gestion pour une marque de vêtements (hoodies, t-shirts, accessoires). Projet final, Master Entrepreneuriat & E-Commerce.
 
 - **Boutique** : 62 modèles et 159 variantes répartis en deux collections, choix de la couleur et de la taille, guide des tailles, filtres, panier, commande avec paiement à la livraison.
-- **Espace gérant** (`/gerant`) : commandes, statuts, commandes à vérifier, stock par taille, indicateurs.
+- **Espace gérant** (`/gerant`) : commandes, statuts, commandes à vérifier, historique par date, messages traités et à traiter, stock par taille, indicateurs, ajout de produits et de collections avec photo.
 - **Service client** : assistant automatique sur les pages de la boutique (articles, stock, livraison, échanges), puis WhatsApp ou message au gérant.
 - **Données** : Cloud Firestore en temps réel. La commande et la baisse du stock sont écrites dans une même transaction.
 - **SEO** : une page par produit, JSON-LD `Product`, `sitemap.xml`, `robots.txt`, images WebP.

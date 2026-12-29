@@ -11,6 +11,8 @@ export const libelle = a => (a.taille === 'Unique' ? a.nom : `${a.nom}, ${enTail
 export const somme = o => Object.values(o).reduce((s, n) => s + n, 0);
 // Ajoute (signe 1) ou retire (signe -1) des quantités par taille.
 export const ajuster = (tailles, q, signe) => ({ ...tailles, ...Object.fromEntries(Object.entries(q).map(([t, n]) => [t, (tailles[t] || 0) + signe * n])) });
+// « Été 2027 ! » → « ete-2027 », pour les adresses.
+export const identifiant = s => String(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60);
 export const dh = n => `${Number(n).toLocaleString('fr-FR', { maximumFractionDigits: 2 })} DH`;
 
 export function calculer(articles) {
@@ -40,6 +42,21 @@ export function numeroCommande(d = new Date()) {
   const lettres = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
   const jour = `${d.getFullYear()}${String(d.getMonth() + 1).padStart(2, '0')}${String(d.getDate()).padStart(2, '0')}`;
   return `DY-${jour}-${[...alea].map(x => lettres[x % 32]).join('')}`;
+}
+
+// Jour au Maroc, au format 2026-12-29 : se compare et se trie comme un texte.
+export const jourMaroc = d => new Intl.DateTimeFormat('fr-CA', { year: 'numeric', month: '2-digit', day: '2-digit', timeZone: 'Africa/Casablanca' }).format(d);
+// Premier et dernier jour d'une période, inclus. Vide = sans limite.
+export function bornes(periode, maintenant = new Date()) {
+  const j = jourMaroc(maintenant), decaler = n => { const d = new Date(`${j}T12:00:00Z`); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); };
+  const [a, m] = j.split('-').map(Number);
+  if (periode === 'jour') return [j, j];
+  if (periode === 'hier') return [decaler(-1), decaler(-1)];
+  if (periode === '7') return [decaler(-6), j];
+  if (periode === '30') return [decaler(-29), j];
+  if (periode === 'mois') return [`${j.slice(0, 7)}-01`, j];
+  if (periode === 'dernier') return [new Date(Date.UTC(a, m - 2, 1)).toISOString().slice(0, 10), new Date(Date.UTC(a, m - 1, 0)).toISOString().slice(0, 10)];
+  return ['', ''];
 }
 
 const heureMaroc = d => Number(new Intl.DateTimeFormat('fr-FR', { hour: 'numeric', hourCycle: 'h23', timeZone: 'Africa/Casablanca' }).formatToParts(d).find(p => p.type === 'hour').value);

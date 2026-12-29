@@ -48,7 +48,7 @@ const liens = profondeur => {
   };
 };
 
-function page({ chemin, titre, description, corps, script, donnees = [], indexer = true, profondeur = 0, image = 'partage.png', type = 'website', aide = true }) {
+function page({ chemin, titre, description, corps, script, donnees = [], indexer = true, canonique: adresseFixe = true, profondeur = 0, image = 'partage.png', type = 'website', aide = true }) {
   const l = chemin === '404' && !apercu ? { r: '/', accueil: '/', page: n => `/${n}` } : liens(profondeur);
   const canonique = SITE + (chemin === 'index' ? '/' : `/${chemin}`);
   return `<!DOCTYPE html>
@@ -58,7 +58,7 @@ function page({ chemin, titre, description, corps, script, donnees = [], indexer
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${e(titre)}</title>
 <meta name="description" content="${e(description)}">
-${indexer ? `<link rel="canonical" href="${canonique}">` : '<meta name="robots" content="noindex">'}
+${indexer ? (adresseFixe ? `<link rel="canonical" href="${canonique}">` : '') : '<meta name="robots" content="noindex">'}
 ${cfg.codeSearchConsole ? `<meta name="google-site-verification" content="${e(cfg.codeSearchConsole)}">\n` : ''}<meta property="og:type" content="${type}">
 <meta property="og:site_name" content="Dy Rodeo">
 <meta property="og:title" content="${e(titre)}">
@@ -85,7 +85,7 @@ ${corps(l)}
 <footer class="pied">
   <div class="pied-grille">
     <div><p class="marque">DY RODEO</p><p>Vêtements et accessoires western.<br>Livrés partout au Maroc.</p></div>
-    <div><h2>Boutique</h2><ul>${collections.map(c => `<li><a href="${l.page(c.id)}">${e(c.nom)}</a></li>`).join('')}</ul></div>
+    <div><h2>Boutique</h2><ul id="pied-collections">${collections.map(c => `<li><a href="${l.page(c.id)}">${e(c.nom)}</a></li>`).join('')}</ul></div>
     <div><h2>Aide</h2><ul>
       <li><a href="${l.accueil}#marque">La marque</a></li>
       <li><a href="${l.accueil}#livraison">Livraison et paiement</a></li>
@@ -189,7 +189,7 @@ for (const c of collections) {
   <div class="section-tete">
     <div class="filtres" role="group" aria-label="Filtrer par rayon"><button type="button" data-filtre="" aria-pressed="true">Tout</button>${rayons(c).map(x => `<button type="button" data-filtre="${e(x)}" data-ancre="${ancre(x)}" aria-pressed="false">${e(x)}</button>`).join('')}</div>
     <label class="tri">Trier <select id="tri"><option value="">Sélection</option><option value="croissant">Prix croissant</option><option value="decroissant">Prix décroissant</option></select></label></div>
-  <ul class="grille" id="grille">${c.modeles.map(m => vignette(m, l)).join('\n')}</ul>
+  <ul class="grille" id="grille" data-collection="${c.id}">${c.modeles.map(m => vignette(m, l)).join('\n')}</ul>
 </section>` : `<section class="attente"><img src="${l.r}img/${c.image}.webp" alt="${e(c.alt)}" width="1200" height="1300">
   <div><h1>${e(c.nom)}</h1><p>Les premières pièces arrivent bientôt.</p><a class="bouton" href="${l.page(collections.find(x => x.modeles.length).id)}">Voir la ${e(minuscule(collections.find(x => x.modeles.length).nom))}</a></div></section>`),
   }));
@@ -276,15 +276,45 @@ ecrire('gerant.html', page({
     <button class="bouton" type="submit">Se connecter</button>
   </form>
   <div id="tableau" hidden>
+    <p class="ajout-haut"><button type="button" class="bouton" id="ajouter-produit">Ajouter un produit</button></p>
+    <p class="fait" id="fait" role="status"></p>
     <p class="erreur bloc" id="e-gerant" role="alert"></p>
     <dl class="chiffres" id="chiffres"></dl>
-    <section><div class="catalogue-tete"><h2>Commandes</h2><label class="tri">Afficher <select id="filtre-statut"><option value="">toutes</option><option value="verifier">à vérifier</option><option>En attente</option><option>Confirmée</option><option>Expédiée</option><option>Livrée</option><option>Annulée</option></select></label></div>
+    <section><div class="catalogue-tete"><h2>Commandes</h2><label class="tri">Afficher <select id="filtre-statut"><option value="">toutes</option><option value="verifier">à vérifier</option><option>En attente</option><option>Confirmée</option><option>Expédiée</option><option>Livrée</option><option>Annulée</option></select></label>
+      <label class="tri suite-tri">Période <select id="filtre-periode"><option value="">toutes les dates</option><option value="jour">aujourd’hui</option><option value="hier">hier</option><option value="7">7 derniers jours</option><option value="30">30 derniers jours</option><option value="mois">ce mois-ci</option><option value="dernier">mois dernier</option><option value="dates">choisir les dates</option></select></label></div>
+    <p class="dates" id="dates" hidden><label>Du <input type="date" id="date-debut"></label><label>au <input type="date" id="date-fin"></label></p>
+    <p class="bilan" id="bilan" role="status"></p>
     <div id="commandes"></div></section>
     <section><h2>Messages des clients</h2><div id="messages"></div></section>
-    <section><h2>Stock</h2><div id="stock"></div></section>
+    <section><h2>Produits et stock</h2><div id="stock"></div></section>
     <p class="outils"><button type="button" class="second" id="synchro">Synchroniser le catalogue</button><button type="button" class="second" id="exemples" hidden>Charger des commandes d’exemple</button><button type="button" class="second" id="sortir" hidden>Se déconnecter</button></p>
   </div>
+  <dialog id="ajout-produit" class="panier ajout" aria-labelledby="n-titre"><form id="nouveau" novalidate>
+    <div class="panier-tete"><h2 id="n-titre">Ajouter un produit</h2><button type="button" class="lien" id="n-fermer">Fermer</button></div>
+    <div class="champ"><label for="n-photo">Photo <span>(en hauteur de préférence, elle sera recadrée)</span></label><input id="n-photo" type="file" accept="image/*"><img id="n-apercu" class="apercu-photo" alt="Aperçu de la photo" hidden><p class="erreur" id="e-n-photo"></p></div>
+    <div class="champ"><label for="n-nom">Nom du produit</label><input id="n-nom" maxlength="60" placeholder="Hoodie Étoile"><p class="erreur" id="e-n-nom"></p></div>
+    <div class="deux"><div class="champ"><label for="n-couleur">Couleur</label><input id="n-couleur" maxlength="30" placeholder="Noir"><p class="erreur" id="e-n-couleur"></p></div>
+    <div class="champ"><label for="n-prix">Prix en DH</label><input id="n-prix" type="number" inputmode="numeric" min="1" step="1"><p class="erreur" id="e-n-prix"></p></div></div>
+    <div class="champ"><label for="n-collection">Collection</label><select id="n-collection"></select></div>
+    <div class="champ" id="n-zone-collection" hidden><label for="n-nom-collection">Nom de la nouvelle collection</label><input id="n-nom-collection" maxlength="40" placeholder="Été 2027"><p class="erreur" id="e-n-nom-collection"></p></div>
+    <div class="champ"><label for="n-rayon">Rayon</label><select id="n-rayon"></select></div>
+    <div id="n-zone-tailles"><fieldset class="genres"><legend>Tailles</legend><label><input type="radio" name="n-genre" value="lettres" checked>S à XL</label><label><input type="radio" name="n-genre" value="unique">Taille unique</label><label><input type="radio" name="n-genre" value="telephone">Téléphones</label></fieldset>
+    <div class="champ"><p class="legende">Quantité en stock</p><div class="niveaux" id="n-stocks"></div><p class="erreur" id="e-n-stocks"></p></div></div>
+    <div class="champ"><label for="n-description">Description <span>(facultatif)</span></label><textarea id="n-description" rows="4" maxlength="800"></textarea></div>
+    <p class="erreur bloc" id="e-n-global" role="alert"></p>
+    <button class="bouton large" type="submit" id="n-envoyer">Mettre en vente</button>
+  </form></dialog>
 </div>`,
+}));
+
+// ---------- Produits et collections ajoutés par le gérant : remplis par ajouts.js ----------
+ecrire('article.html', page({
+  chemin: 'article', canonique: false, titre: 'Article de la boutique | Dy Rodeo', description: 'Un article de la boutique Dy Rodeo, livré partout au Maroc avec paiement à la réception.',
+  corps: () => '<div id="zone-article"><p class="cadre texte">Chargement de l’article…</p></div>',
+}));
+ecrire('selection.html', page({
+  chemin: 'selection', indexer: false, titre: 'Collection | Dy Rodeo', description: 'Une collection de la boutique Dy Rodeo.',
+  corps: () => '<div id="zone-selection"><p class="cadre texte">Chargement de la collection…</p></div>',
 }));
 
 // ---------- Pages annexes ----------
@@ -318,7 +348,9 @@ export const livraison = ${JSON.stringify(cfg.livraison)};
 export const gestion = ${JSON.stringify(cfg.gestion)};
 export const whatsapp = ${JSON.stringify(whatsapp)};
 export const assistant = ${JSON.stringify(reponsesPretes)};
+export const collections = ${JSON.stringify(collections.map(({ id, nom }) => ({ id, nom })))};
+export const rayons = ${JSON.stringify([...new Set(modeles.map(m => m.categorie))])};
 export const firebaseConfig = ${JSON.stringify(cfg.firebase, null, 2)};
 export const catalogue = ${JSON.stringify(produits.map(({ id, nom, modele, couleur, collection, categorie, prix, tailles, stock, descriptionSEO }) => ({ id, nom, modele, couleur, collection, categorie, prix, tailles, stock, image: `/img/${id}-960.webp`, descriptionSEO })), null, 1)};
 `);
-console.log(`${adresses.length + 3 + collections.filter(c => !c.modeles.length).length} pages générées pour ${SITE}${cfg.firebase.projectId ? '' : ' (mode démonstration : Firebase non configuré)'}`);
+console.log(`${adresses.length + 5 + collections.filter(c => !c.modeles.length).length} pages générées pour ${SITE}${cfg.firebase.projectId ? '' : ' (mode démonstration : Firebase non configuré)'}`);

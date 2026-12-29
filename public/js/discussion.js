@@ -3,6 +3,7 @@ import base, { demo } from './donnees.js';
 import { assistant, whatsapp } from './config.js';
 import { dh, normaliserTelephone } from './logique.js';
 import { produits, lienPage, photo, h } from './boutique.js';
+import { lienProduit } from './ajouts.js';
 import { repondre, disponibilite } from './assistant.js';
 
 const CLE = 'dyrodeo-discussion-2';
@@ -24,7 +25,7 @@ const adresseWhatsapp = () => { const q = etat.messages.filter(m => m.moi).at(-1
 function bulle(m, dernier) {
   const fiches = (m.ids || []).map(id => produits.find(p => p.id === id)).filter(Boolean);
   return `<div class="bulle${m.moi ? ' moi' : ''}"><p>${h(m.texte)}</p></div>
-  ${fiches.length ? `<ul class="trouves">${fiches.map(p => `<li><a href="${lienPage(`produits/${p.id}`)}">${photo(p)}<span><strong>${h(p.nom)}</strong><span>${dh(p.prix)}</span><span>${h(disponibilite(p))}</span></span></a></li>`).join('')}</ul>` : ''}
+  ${fiches.length ? `<ul class="trouves">${fiches.map(p => `<li><a href="${h(lienProduit(p))}">${photo(p)}<span><strong>${h(p.nom)}</strong><span>${dh(p.prix)}</span><span>${h(disponibilite(p))}</span></span></a></li>`).join('')}</ul>` : ''}
   ${m.liens?.length ? `<p class="renvois">${m.liens.map(([t, page]) => `<a href="${lien(page)}">${h(t)}</a>`).join('')}</p>` : ''}
   ${dernier && m.humain ? `<div class="choix-aide">${whatsapp ? `<a class="second plein" href="${h(adresseWhatsapp())}" target="_blank" rel="noopener">Ouvrir WhatsApp</a>` : ''}<button type="button" class="second" data-laisser>Laisser un message</button></div>` : ''}
   ${dernier && m.choix?.length ? `<div class="choix-aide">${m.choix.map(c => `<button type="button" class="second" data-question="${h(c)}">${h(c)}</button>`).join('')}</div>` : ''}`;

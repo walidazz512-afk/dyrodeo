@@ -10,7 +10,7 @@ let fini = false;
 function recap() {
   if (fini) return;
   const l = lignes(), t = calculer(l);
-  $('valider').disabled = !l.length;
+  $('valider').disabled = !l.length || l.length < Object.keys(lirePanier()).length;   // un article ajouté par le gérant attend la réponse de la base
   $('recap').innerHTML = l.length
     ? `<ul>${l.map(x => `<li><span>${x.quantite} × ${h(libelle(x))}</span><span>${dh(x.prix * x.quantite)}</span></li>`).join('')}<li><span>Livraison</span><span>${t.frais ? dh(t.frais) : 'Offerte'}</span></li><li class="somme"><span>Total à la livraison</span><span>${dh(t.total)}</span></li></ul>`
     : '<p>Votre panier est vide. Choisissez d’abord un produit dans la boutique.</p>';
