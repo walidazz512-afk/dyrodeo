@@ -1,0 +1,91 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // UID du compte gérant (Authentication > Utilisateurs).
+    function estGerant() {
+      return request.auth != null && request.auth.uid in ['L0fRIA1RSCRGqSdxEEPbxYi6OlJ3'];
+    }
+    function commande(numero) {
+      return /databases/$(database)/documents/commandes/$(numero);
+    }
+
+    // La taille t baisse exactement de la quantité commandée, sans passer sous zéro.
+    function tailleJuste(avant, apres, q, t) {
+      return q.get(t, 0) is int && q.get(t, 0) >= 0
+        && apres.get(t, 0) is int && apres.get(t, 0) >= 0
+        && avant.get(t, 0) - apres.get(t, 0) == q.get(t, 0);
+    }
+
+    match /produits/{produitId} {
+      allow read: if true;
+      allow create, delete: if estGerant();
+      allow update: if estGerant() || baisseLieeAUneCommande();
+
+      // Un client ne peut que baisser le stock, de la quantité exacte
+      // inscrite dans une commande créée au même instant.
+      function baisseLieeAUneCommande() {
+        let avant = resource.data;
+        let apres = request.resource.data;
+        let q = getAfter(commande(apres.derniereCommande)).data.quantites[produitId];
+        return apres.diff(avant).affectedKeys().hasOnly(['tailles', 'stock', 'derniereCommande'])
+          && apres.tailles.keys().toSet() == avant.tailles.keys().toSet()
+          && q.keys().hasOnly(['S', 'M', 'L', 'XL', 'Unique', 'iPhone 15', 'iPhone 16', 'Galaxy S24', 'Galaxy S25'])
+          && tailleJuste(avant.tailles, apres.tailles, q, 'S')
+          && tailleJuste(avant.tailles, apres.tailles, q, 'M')
+          && tailleJuste(avant.tailles, apres.tailles, q, 'L')
+          && tailleJuste(avant.tailles, apres.tailles, q, 'XL')
+          && tailleJuste(avant.tailles, apres.tailles, q, 'Unique')
+          && tailleJuste(avant.tailles, apres.tailles, q, 'iPhone 15')
+          && tailleJuste(avant.tailles, apres.tailles, q, 'iPhone 16')
+          && tailleJuste(avant.tailles, apres.tailles, q, 'Galaxy S24')
+          && tailleJuste(avant.tailles, apres.tailles, q, 'Galaxy S25')
+          && apres.stock is int
+          && apres.stock < avant.stock
+          && apres.stock == apres.tailles.get('S', 0) + apres.tailles.get('M', 0) + apres.tailles.get('L', 0)
+                          + apres.tailles.get('XL', 0) + apres.tailles.get('Unique', 0)
+                          + apres.tailles.get('iPhone 15', 0) + apres.tailles.get('iPhone 16', 0)
+                          + apres.tailles.get('Galaxy S24', 0) + apres.tailles.get('Galaxy S25', 0)
+          && !exists(commande(apres.derniereCommande));
+      }
+    }
+
+    // Messages laissés dans la discussion : tout le monde peut écrire, seul le gérant peut lire.
+    match /messages/{id} {
+      allow read, update, delete: if estGerant();
+      allow create: if messageValide();
+
+      function messageValide() {
+        let d = request.resource.data;
+        return d.keys().hasOnly(['nom', 'telephone', 'message', 'traite', 'date'])
+          && d.nom is string && d.nom.size() >= 2 && d.nom.size() <= 80
+          && d.telephone is string && d.telephone.matches('^[+]212[5-7][0-9]{8}$')
+          && d.message is string && d.message.size() >= 5 && d.message.size() <= 800
+          && d.traite == false
+          && d.date == request.time;
+      }
+    }
+
+    match /commandes/{numero} {
+      allow read, update, delete: if estGerant();
+      allow create: if commandeValide();
+
+      function commandeValide() {
+        let d = request.resource.data;
+        return numero.matches('^DY-[0-9]{8}-[A-Z0-9]{6}$')
+          && d.keys().hasOnly(['client', 'telephone', 'email', 'ville', 'adresse', 'articles', 'quantites', 'frais', 'total', 'statut', 'date'])
+          && d.client is string && d.client.size() >= 3 && d.client.size() <= 80
+          && d.telephone is string && d.telephone.matches('^[+]212[5-7][0-9]{8}$')
+          && d.email is string && d.email.size() <= 120
+          && d.ville is string && d.ville.size() >= 2 && d.ville.size() <= 60
+          && d.adresse is string && d.adresse.size() >= 8 && d.adresse.size() <= 250
+          && d.articles is list && d.articles.size() >= 1 && d.articles.size() <= 20
+          && d.quantites is map && d.quantites.size() >= 1 && d.quantites.size() <= d.articles.size()
+          && d.frais is number && d.frais >= 0
+          && d.total is number && d.total > 0
+          && d.statut == 'En attente'
+          && d.date == request.time;
+      }
+    }
+  }
+}

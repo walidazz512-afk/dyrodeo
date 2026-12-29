@@ -1,0 +1,285 @@
+[
+  {"id": "hoodie-lasso", "nom": "Hoodie Lasso", "format": "Imprimé poitrine", "collection": "collection-privee", "categorie": "Hoodies", "prix": 349, "seo": "motif western imprimé", "motif": "un lasso imprimé autour du nom Dy Rodeo", "accroche": "Le nom de la marque, pris au lasso.", "description": "Une corde fait le tour du nom Dy Rodeo et se termine en boucle. Le motif est imprimé sur la poitrine, la coupe est ample et la capuche se règle au cordon.", "details": [["Matière", "Molleton"], ["Coupe", "Ample, unisexe"], ["Marquage", "Impression poitrine"], ["Entretien", "30 °C, à l’envers"]], "couleurs": [
+    {"id": "noir", "nom": "Noir", "teinte": "#202124", "tailles": {"S": 4, "M": 8, "L": 7, "XL": 3}},
+    {"id": "brique", "nom": "Brique", "teinte": "#B5462F", "tailles": {"S": 3, "M": 5, "L": 5, "XL": 2}},
+    {"id": "nuit", "nom": "Bleu nuit", "teinte": "#22345A", "tailles": {"S": 3, "M": 6, "L": 4, "XL": 2}}
+  ]},
+  {"id": "hoodie-college", "nom": "Hoodie College", "format": "Brodé poitrine", "collection": "collection-privee", "categorie": "Hoodies", "prix": 379, "seo": "lettres universitaires", "motif": "Dy Rodeo brodé en arc, lettres universitaires", "accroche": "Des lettres en arc, une étoile, un club.", "description": "Dy Rodeo s’écrit en arc, dans des lettres de vieille université américaine, au-dessus d’une étoile et de la mention Hoodie Club. Grande poche avant et ourlet arrondi.", "details": [["Matière", "Molleton"], ["Coupe", "Ample, unisexe"], ["Marquage", "Broderie poitrine"], ["Entretien", "30 °C, à l’envers"]], "couleurs": [
+    {"id": "bordeaux", "nom": "Bordeaux", "teinte": "#6E1A2B", "tailles": {"S": 3, "M": 6, "L": 5, "XL": 2}},
+    {"id": "foret", "nom": "Vert forêt", "teinte": "#1F4A34", "tailles": {"S": 2, "M": 5, "L": 5, "XL": 3}},
+    {"id": "gris", "nom": "Gris", "teinte": "#B9BABB", "tailles": {"S": 4, "M": 6, "L": 4, "XL": 2}}
+  ]},
+  {"id": "hoodie-fer-a-cheval", "nom": "Hoodie Fer à cheval", "format": "Imprimé poitrine", "collection": "collection-privee", "categorie": "Hoodies", "prix": 359, "seo": "coupe courte unisexe", "motif": "un fer à cheval et les lettres Dy Rodeo", "accroche": "Le porte-bonheur, en grand sur la poitrine.", "description": "Un fer à cheval encadre les initiales DY, avec Rodeo en dessous. La coupe est courte et large, les épaules tombent et la poche avant reste bien visible.", "details": [["Matière", "Molleton"], ["Coupe", "Courte et large, unisexe"], ["Marquage", "Impression poitrine"], ["Entretien", "30 °C, à l’envers"]], "couleurs": [
+    {"id": "creme", "nom": "Crème", "teinte": "#EDE4D2", "tailles": {"S": 3, "M": 5, "L": 4, "XL": 2}},
+    {"id": "marron", "nom": "Marron", "teinte": "#5E3A26", "tailles": {"S": 2, "M": 5, "L": 4, "XL": 2}},
+    {"id": "rose", "nom": "Rose", "teinte": "#E7B3BB", "tailles": {"S": 4, "M": 6, "L": 3, "XL": 1}}
+  ]},
+  {"id": "hoodie-sherif-zippe", "nom": "Hoodie zippé Shérif", "format": "Zip, brodé côté cœur", "collection": "collection-privee", "categorie": "Hoodies", "prix": 399, "seo": "étoile brodée", "motif": "une étoile de shérif DY Rodeo brodée côté cœur", "accroche": "L’étoile de shérif, côté cœur.", "description": "Un zip intégral, deux poches et une étoile à cinq branches brodée côté cœur, avec les initiales DY au centre. Le plus discret de la collection, et le plus facile à superposer.", "details": [["Matière", "Molleton"], ["Coupe", "Droite, unisexe"], ["Marquage", "Broderie côté cœur"], ["Entretien", "30 °C, zip fermé"]], "couleurs": [
+    {"id": "noir", "nom": "Noir", "teinte": "#222326", "tailles": {"S": 4, "M": 7, "L": 6, "XL": 3}},
+    {"id": "kaki", "nom": "Kaki", "teinte": "#666848", "tailles": {"S": 3, "M": 5, "L": 5, "XL": 2}},
+    {"id": "roi", "nom": "Bleu roi", "teinte": "#2B52B5", "tailles": {"S": 1, "M": 1, "L": 1, "XL": 0}}
+  ]},
+  {"id": "hoodie-desert", "nom": "Hoodie Désert", "format": "Imprimé poitrine", "collection": "collection-privee", "categorie": "Hoodies", "prix": 359, "seo": "soleil et cactus western", "motif": "un coucher de soleil, des cactus et Dy Rodeo", "accroche": "Un coucher de soleil et trois cactus.", "description": "Cinq bandes de couleur pour le soleil, trois cactus en ombre chinoise et Dy Rodeo en lettres épaisses. L’imprimé est le même sur les trois couleurs, mais l’ambiance change à chaque fois.", "details": [["Matière", "Molleton"], ["Coupe", "Ample, unisexe"], ["Marquage", "Impression 7 couleurs"], ["Entretien", "30 °C, à l’envers"]], "couleurs": [
+    {"id": "sable", "nom": "Sable", "teinte": "#DCC5A0", "tailles": {"S": 3, "M": 6, "L": 5, "XL": 2}},
+    {"id": "noir", "nom": "Noir", "teinte": "#202124", "tailles": {"S": 4, "M": 7, "L": 5, "XL": 3}},
+    {"id": "lavande", "nom": "Lavande", "teinte": "#B9A8D6", "tailles": {"S": 3, "M": 4, "L": 3, "XL": 1}}
+  ]},
+  {"id": "hoodie-bicolore", "nom": "Hoodie Bicolore", "format": "Deux tons, brodé", "collection": "collection-privee", "categorie": "Hoodies", "prix": 389, "seo": "signature brodée", "motif": "la signature Dy Rodeo brodée sur deux tons", "accroche": "Deux couleurs, une signature.", "description": "Le haut et le bas se séparent à hauteur de poitrine, avec la signature Dy Rodeo brodée juste au-dessus de la couture. Coupe courte et large, poche avant.", "details": [["Matière", "Molleton"], ["Coupe", "Courte et large, unisexe"], ["Marquage", "Broderie poitrine"], ["Entretien", "30 °C, séparément"]], "couleurs": [
+    {"id": "marine", "nom": "Marine et écru", "teinte": "#1F2F55", "teinte2": "#EDE6D6", "tailles": {"S": 3, "M": 5, "L": 4, "XL": 2}},
+    {"id": "noir", "nom": "Écru et noir", "teinte": "#EDE8DD", "teinte2": "#222326", "tailles": {"S": 3, "M": 6, "L": 4, "XL": 2}},
+    {"id": "sapin", "nom": "Sapin et sable", "teinte": "#21503B", "teinte2": "#D9C39A", "tailles": {"S": 2, "M": 4, "L": 4, "XL": 2}}
+  ]},
+  {"id": "tshirt-tour", "nom": "T-shirt Wild Tour", "format": "Effet délavé, grand visuel", "collection": "collection-privee", "categorie": "T-shirts", "prix": 199, "seo": "crâne délavé", "motif": "un grand crâne de taureau façon affiche de concert", "accroche": "Une affiche de concert, sur un coton délavé.", "description": "Un crâne de taureau, des rayons et sept villes marocaines en guise de dates de tournée. Le tissu a un effet délavé irrégulier, comme un t-shirt retrouvé au fond d’un coffre.", "details": [["Matière", "Jersey épais"], ["Coupe", "Droite, unisexe"], ["Marquage", "Grande impression"], ["Entretien", "30 °C, à l’envers"]], "couleurs": [
+    {"id": "noir", "nom": "Noir délavé", "teinte": "#2f2f31", "tailles": {"S": 6, "M": 7, "L": 8, "XL": 4}},
+    {"id": "brun", "nom": "Brun délavé", "teinte": "#5b3c2a", "tailles": {"S": 4, "M": 8, "L": 4, "XL": 4}},
+    {"id": "bleu", "nom": "Bleu délavé", "teinte": "#3f5878", "tailles": {"S": 6, "M": 7, "L": 7, "XL": 3}}
+  ]},
+  {"id": "tshirt-bandana", "nom": "T-shirt Bandana", "format": "Motif intégral", "collection": "collection-privee", "categorie": "T-shirts", "prix": 189, "seo": "motif cachemire intégral", "motif": "un motif bandana intégral et un médaillon DY Rodeo", "accroche": "Un bandana entier, taillé en t-shirt.", "description": "Le motif cachemire des foulards de cowboy couvre tout le t-shirt, manches comprises, autour d’un médaillon DY Rodeo au centre.", "details": [["Matière", "Jersey"], ["Coupe", "Ample, unisexe"], ["Marquage", "Motif intégral"], ["Entretien", "30 °C, à l’envers"]], "couleurs": [
+    {"id": "rouge", "nom": "Rouge", "teinte": "#A81F2A", "tailles": {"S": 3, "M": 9, "L": 5, "XL": 5}},
+    {"id": "marine", "nom": "Marine", "teinte": "#1D2F57", "tailles": {"S": 5, "M": 6, "L": 6, "XL": 3}},
+    {"id": "noir", "nom": "Noir", "teinte": "#1c1c1e", "tailles": {"S": 3, "M": 9, "L": 5, "XL": 2}}
+  ]},
+  {"id": "tshirt-flammes", "nom": "T-shirt Flammes", "format": "Flammes à l’ourlet", "collection": "collection-privee", "categorie": "T-shirts", "prix": 189, "seo": "flammes rétro", "motif": "des flammes à l’ourlet et Dy Rodeo en dégradé", "accroche": "Des flammes qui montent depuis l’ourlet.", "description": "Le style des carrosseries des années 2000 : des flammes en trois couleurs partent du bas, et Dy Rodeo s’affiche en dégradé sur la poitrine.", "details": [["Matière", "Jersey"], ["Coupe", "Droite, unisexe"], ["Marquage", "Grande impression"], ["Entretien", "30 °C, à l’envers"]], "couleurs": [
+    {"id": "noir", "nom": "Noir", "teinte": "#1d1d1f", "tailles": {"S": 5, "M": 8, "L": 4, "XL": 2}},
+    {"id": "blanc", "nom": "Blanc", "teinte": "#F1F0EC", "tailles": {"S": 3, "M": 9, "L": 5, "XL": 2}},
+    {"id": "sapin", "nom": "Vert sapin", "teinte": "#1f4335", "tailles": {"S": 6, "M": 8, "L": 4, "XL": 5}}
+  ]},
+  {"id": "tshirt-retro", "nom": "T-shirt Boot Rétro", "format": "Imprimé années 70", "collection": "collection-privee", "categorie": "T-shirts", "prix": 169, "seo": "botte années 70", "motif": "une botte de cowboy et des lettres à étages", "accroche": "Une botte, trois couleurs, un air des années 70.", "description": "Une botte de cowboy au-dessus de lettres à étages, dans des couleurs chaudes qui rappellent les vieilles enseignes de bord de route.", "details": [["Matière", "Jersey"], ["Coupe", "Droite, unisexe"], ["Marquage", "Impression poitrine"], ["Entretien", "30 °C, à l’envers"]], "couleurs": [
+    {"id": "creme", "nom": "Crème", "teinte": "#EFE6D3", "tailles": {"S": 4, "M": 9, "L": 6, "XL": 3}},
+    {"id": "sable", "nom": "Sable", "teinte": "#D8BE94", "tailles": {"S": 3, "M": 9, "L": 5, "XL": 2}},
+    {"id": "ciel", "nom": "Bleu ciel", "teinte": "#A9C8DC", "tailles": {"S": 6, "M": 9, "L": 7, "XL": 5}}
+  ]},
+  {"id": "survetement-sherif", "nom": "Survêtement Shérif", "format": "Veste zippée et jogging", "collection": "collection-privee", "categorie": "Survêtements", "prix": 649, "seo": "veste et jogging", "motif": "une étoile de shérif sur la veste et le pantalon", "accroche": "La veste zippée et le jogging, assortis.", "description": "Le hoodie zippé Shérif et son jogging, dans la même teinte, avec l’étoile brodée sur les deux pièces. Acheté en ensemble, il revient moins cher que les deux pièces séparées.", "details": [["Contenu", "Veste zippée et jogging"], ["Matière", "Molleton"], ["Marquage", "Broderie sur les deux pièces"], ["Entretien", "30 °C, à l’envers"]], "couleurs": [
+    {"id": "noir", "nom": "Noir", "teinte": "#222326", "tailles": {"S": 6, "M": 9, "L": 7, "XL": 2}},
+    {"id": "kaki", "nom": "Kaki", "teinte": "#666848", "tailles": {"S": 3, "M": 6, "L": 6, "XL": 4}},
+    {"id": "roi", "nom": "Bleu roi", "teinte": "#2B52B5", "tailles": {"S": 5, "M": 8, "L": 6, "XL": 2}}
+  ]},
+  {"id": "survetement-college", "nom": "Survêtement College", "format": "Hoodie et jogging", "collection": "collection-privee", "categorie": "Survêtements", "prix": 629, "seo": "ensemble hoodie et jogging", "motif": "Dy Rodeo en arc sur le hoodie et le long de la jambe", "accroche": "Tout le club, de la capuche aux chevilles.", "description": "Le hoodie College à lettres brodées et un jogging où Dy Rodeo descend le long de la jambe. Mêmes couleurs, même molleton.", "details": [["Contenu", "Hoodie et jogging"], ["Matière", "Molleton"], ["Marquage", "Broderie et impression"], ["Entretien", "30 °C, à l’envers"]], "couleurs": [
+    {"id": "bordeaux", "nom": "Bordeaux", "teinte": "#6E1A2B", "tailles": {"S": 5, "M": 6, "L": 6, "XL": 4}},
+    {"id": "foret", "nom": "Vert forêt", "teinte": "#1F4A34", "tailles": {"S": 5, "M": 9, "L": 8, "XL": 3}},
+    {"id": "gris", "nom": "Gris", "teinte": "#B9BABB", "tailles": {"S": 3, "M": 8, "L": 7, "XL": 2}}
+  ]},
+  {"id": "jean-droit", "nom": "Jean droit Crâne", "format": "Brodé sur la cuisse", "collection": "collection-privee", "categorie": "Jeans et joggings", "prix": 449, "seo": "broderie sur la cuisse", "motif": "un crâne de taureau brodé sur la cuisse", "accroche": "Un jean droit, un crâne brodé.", "description": "Une coupe droite et haute, des poches classiques et un crâne de taureau brodé sur la cuisse. La version bleu clair a les bas effilochés.", "details": [["Matière", "Denim"], ["Coupe", "Droite, taille haute"], ["Marquage", "Broderie cuisse"], ["Entretien", "30 °C, à l’envers, seul"]], "couleurs": [
+    {"id": "brut", "nom": "Bleu brut", "teinte": "#23395d", "tailles": {"S": 3, "M": 6, "L": 7, "XL": 2}},
+    {"id": "noir", "nom": "Noir", "teinte": "#2b2b2e", "tailles": {"S": 6, "M": 6, "L": 8, "XL": 2}},
+    {"id": "clair", "nom": "Bleu clair", "teinte": "#6f95bd", "tailles": {"S": 4, "M": 6, "L": 4, "XL": 4}}
+  ]},
+  {"id": "jean-flammes", "nom": "Jean baggy Flammes", "format": "Flammes aux chevilles", "collection": "collection-privee", "categorie": "Jeans et joggings", "prix": 529, "seo": "coupe large", "motif": "des flammes aux chevilles et la signature Dy Rodeo", "accroche": "Large en haut, en feu en bas.", "description": "Un baggy qui casse sur la chaussure, avec des flammes sur les deux jambes et la signature Dy Rodeo brodée sur la cuisse. La pièce la plus voyante de la collection.", "details": [["Matière", "Denim"], ["Coupe", "Baggy"], ["Marquage", "Impression et broderie"], ["Entretien", "30 °C, à l’envers, seul"]], "couleurs": [
+    {"id": "clair", "nom": "Bleu clair", "teinte": "#6f95bd", "tailles": {"S": 3, "M": 8, "L": 6, "XL": 5}},
+    {"id": "noir", "nom": "Noir", "teinte": "#333337", "tailles": {"S": 5, "M": 9, "L": 4, "XL": 5}},
+    {"id": "gris", "nom": "Gris", "teinte": "#8d9094", "tailles": {"S": 5, "M": 6, "L": 6, "XL": 4}}
+  ]},
+  {"id": "jogging-dy", "nom": "Jogging Dy Rodeo", "format": "Lettres sur la jambe", "collection": "collection-privee", "categorie": "Jeans et joggings", "prix": 279, "seo": "lettres sur la jambe", "motif": "Dy Rodeo écrit le long de la jambe", "accroche": "Le nom de la marque, tout le long de la jambe.", "description": "Une coupe fuselée, une taille élastique à cordon et Dy Rodeo qui descend le long de la jambe droite. Il s’accorde avec tous les hoodies.", "details": [["Matière", "Molleton"], ["Coupe", "Fuselée, taille élastique"], ["Marquage", "Impression jambe"], ["Entretien", "30 °C, à l’envers"]], "couleurs": [
+    {"id": "gris", "nom": "Gris", "teinte": "#B4B6B8", "tailles": {"S": 6, "M": 8, "L": 7, "XL": 3}},
+    {"id": "noir", "nom": "Noir", "teinte": "#202124", "tailles": {"S": 4, "M": 8, "L": 8, "XL": 4}},
+    {"id": "bordeaux", "nom": "Bordeaux", "teinte": "#6E1A2B", "tailles": {"S": 4, "M": 6, "L": 5, "XL": 2}},
+    {"id": "foret", "nom": "Vert forêt", "teinte": "#1F4A34", "tailles": {"S": 5, "M": 7, "L": 5, "XL": 3}}
+  ]},
+  {"id": "polo-crane", "nom": "Polo Crâne", "format": "Brodé côté cœur", "collection": "collection-privee", "categorie": "Classiques", "prix": 249, "seo": "brodé côté cœur", "motif": "un crâne de taureau brodé côté cœur", "accroche": "Le polo classique, avec des cornes.", "description": "Un polo en maille piquée, col et manches bordés d’un liseré, avec un petit crâne de taureau à la place du logo attendu.", "details": [["Matière", "Maille piquée"], ["Coupe", "Droite"], ["Marquage", "Broderie côté cœur"], ["Entretien", "30 °C, à l’envers"]], "couleurs": [
+    {"id": "vert", "nom": "Vert", "teinte": "#1f7a4a", "tailles": {"S": 3, "M": 9, "L": 4, "XL": 3}},
+    {"id": "marine", "nom": "Marine", "teinte": "#1D2B4C", "tailles": {"S": 3, "M": 7, "L": 8, "XL": 3}},
+    {"id": "bordeaux", "nom": "Bordeaux", "teinte": "#6B1B2A", "tailles": {"S": 3, "M": 7, "L": 6, "XL": 2}}
+  ]},
+  {"id": "chemise-western", "nom": "Chemise western", "format": "Carreaux, poches à rabat", "collection": "collection-privee", "categorie": "Classiques", "prix": 349, "seo": "chemise à carreaux", "motif": "deux poches à rabat et une étoile dorée brodée", "accroche": "La chemise de cowboy, à carreaux.", "description": "Deux poches à rabat, des empiècements aux épaules et une étoile dorée brodée. Fermée avec un jean, ou ouverte sur un t-shirt.", "details": [["Matière", "Coton gratté"], ["Coupe", "Droite"], ["Marquage", "Broderie épaule"], ["Entretien", "30 °C, à l’envers"]], "couleurs": [
+    {"id": "rouge", "nom": "Rouge et denim", "teinte": "#A3222C", "tailles": {"S": 4, "M": 9, "L": 8, "XL": 5}},
+    {"id": "noir", "nom": "Noir et blanc", "teinte": "#2a2c33", "tailles": {"S": 6, "M": 7, "L": 6, "XL": 5}}
+  ]},
+  {"id": "chemise-rayee", "nom": "Chemise rayée", "format": "Signature brodée", "collection": "collection-privee", "categorie": "Classiques", "prix": 329, "seo": "signature brodée", "motif": "la signature Dy Rodeo brodée sur la poitrine", "accroche": "Une vraie chemise, signée.", "description": "Des rayures fines, un col boutonné et la signature Dy Rodeo brodée sur la poitrine. Pour les jours où le hoodie ne passe pas.", "details": [["Matière", "Popeline"], ["Coupe", "Ample"], ["Marquage", "Broderie poitrine"], ["Entretien", "30 °C, repassage doux"]], "couleurs": [
+    {"id": "ecru", "nom": "Écru", "teinte": "#D9CFC8", "tailles": {"S": 4, "M": 8, "L": 6, "XL": 2}},
+    {"id": "ciel", "nom": "Bleu ciel", "teinte": "#B9CEDF", "tailles": {"S": 5, "M": 7, "L": 8, "XL": 5}}
+  ]},
+  {"id": "casquette-patch", "nom": "Casquette Patch", "format": "Écusson rond", "collection": "collection-privee", "categorie": "Casquettes et bonnets", "prix": 159, "seo": "écusson brodé", "motif": "un écusson rond à crâne de taureau", "accroche": "Un gros écusson au milieu du front.", "description": "Un écusson rond brodé, avec le crâne de taureau et Dy Rodeo en arc. Visière courbée et surpiquée.", "details": [["Matière", "Toile"], ["Taille", "Unique, réglable"], ["Marquage", "Écusson cousu"], ["Entretien", "À la main, eau froide"]], "couleurs": [
+    {"id": "rouge", "nom": "Rouge", "teinte": "#A3222C", "tailles": {"Unique": 20}},
+    {"id": "noir", "nom": "Noir", "teinte": "#222224", "tailles": {"Unique": 21}},
+    {"id": "bleu", "nom": "Bleu", "teinte": "#2A3E68", "tailles": {"Unique": 12}}
+  ]},
+  {"id": "casquette-bandana", "nom": "Casquette Bandana", "format": "Motif intégral", "collection": "collection-privee", "categorie": "Casquettes et bonnets", "prix": 169, "seo": "lettres en relief", "motif": "un motif bandana et DY en grosses lettres", "accroche": "Le motif bandana, des panneaux à la visière.", "description": "Le motif cachemire recouvre toute la casquette, visière comprise, avec DY Rodeo en grosses lettres en relief.", "details": [["Matière", "Toile"], ["Taille", "Unique, réglable"], ["Marquage", "Broderie en relief"], ["Entretien", "À la main, eau froide"]], "couleurs": [
+    {"id": "rouge", "nom": "Rouge", "teinte": "#A81F2A", "tailles": {"Unique": 20}},
+    {"id": "noir", "nom": "Noir", "teinte": "#1c1c1e", "tailles": {"Unique": 13}},
+    {"id": "marine", "nom": "Marine", "teinte": "#1D2F57", "tailles": {"Unique": 17}}
+  ]},
+  {"id": "chapeau-western", "nom": "Chapeau western", "format": "Large bord", "collection": "collection-privee", "categorie": "Casquettes et bonnets", "prix": 349, "seo": "large bord", "motif": "un crâne de taureau sur le bord", "accroche": "Le vrai chapeau, large bord et ruban noir.", "description": "Un chapeau à large bord avec un ruban noir à petite boucle et un crâne de taureau brodé sur le bord. Pour les festivals, la plage ou la route.", "details": [["Matière", "Paille tressée"], ["Taille", "Unique"], ["Marquage", "Broderie sur le bord"], ["Entretien", "Chiffon sec"]], "couleurs": [
+    {"id": "creme", "nom": "Crème", "teinte": "#DAD5C3", "tailles": {"Unique": 13}},
+    {"id": "marron", "nom": "Marron", "teinte": "#6B4329", "tailles": {"Unique": 9}},
+    {"id": "noir", "nom": "Noir", "teinte": "#262628", "tailles": {"Unique": 19}}
+  ]},
+  {"id": "bonnet-cuir", "nom": "Bonnet Étiquette", "format": "Étiquette façon cuir", "collection": "collection-privee", "categorie": "Casquettes et bonnets", "prix": 129, "seo": "étiquette façon cuir", "motif": "une grande étiquette façon cuir", "accroche": "Une grande étiquette, comme sur un jean.", "description": "Une maille souple, un revers et une grande étiquette façon cuir surpiquée, reprise de nos jeans.", "details": [["Matière", "Maille"], ["Taille", "Unique"], ["Marquage", "Étiquette cousue"], ["Entretien", "À la main, séchage à plat"]], "couleurs": [
+    {"id": "gris", "nom": "Gris", "teinte": "#8b8d87", "tailles": {"Unique": 9}},
+    {"id": "noir", "nom": "Noir", "teinte": "#232325", "tailles": {"Unique": 20}},
+    {"id": "rouille", "nom": "Rouille", "teinte": "#C25A2E", "tailles": {"Unique": 9}}
+  ]},
+  {"id": "bonnet-patch", "nom": "Bonnet Wild Club", "format": "Écusson rond", "collection": "collection-privee", "categorie": "Casquettes et bonnets", "prix": 129, "seo": "écusson brodé", "motif": "un écusson rond Wild Club", "accroche": "L’écusson Wild Club, version hiver.", "description": "Le même écusson rond que la casquette Patch, cousu sur le revers d’un bonnet long en maille chinée.", "details": [["Matière", "Maille chinée"], ["Taille", "Unique"], ["Marquage", "Écusson cousu"], ["Entretien", "À la main, séchage à plat"]], "couleurs": [
+    {"id": "bleu", "nom": "Bleu chiné", "teinte": "#5f82b0", "tailles": {"Unique": 11}},
+    {"id": "bordeaux", "nom": "Bordeaux", "teinte": "#6E1A2B", "tailles": {"Unique": 17}},
+    {"id": "moutarde", "nom": "Moutarde", "teinte": "#D9A12E", "tailles": {"Unique": 13}}
+  ]},
+  {"id": "ceinture-boucle", "nom": "Ceinture Rodeo", "format": "Grande boucle ovale", "collection": "collection-privee", "categorie": "Accessoires", "prix": 249, "seo": "boucle ovale gravée", "motif": "une grande boucle ovale gravée DY Rodeo", "accroche": "La boucle que gagnent les champions.", "description": "Une grande boucle ovale en métal, gravée DY Rodeo et bordée de perles, sur une ceinture façon cuir surpiquée. À porter avec le jean droit.", "details": [["Matière", "Façon cuir, boucle métal"], ["Largeur", "4 cm"], ["Marquage", "Boucle gravée"], ["Entretien", "Chiffon sec"]], "couleurs": [
+    {"id": "marron", "nom": "Marron, boucle argent", "teinte": "#6B3A1E", "tailles": {"S": 6, "M": 6, "L": 5, "XL": 3}},
+    {"id": "noir", "nom": "Noir, boucle dorée", "teinte": "#1a1a1c", "tailles": {"S": 6, "M": 8, "L": 4, "XL": 4}},
+    {"id": "cognac", "nom": "Cognac, boucle dorée", "teinte": "#A8602C", "tailles": {"S": 3, "M": 8, "L": 7, "XL": 2}}
+  ]},
+  {"id": "coque", "nom": "Coque de téléphone", "format": "Souple, antichoc", "collection": "collection-privee", "categorie": "Accessoires", "prix": 99, "seo": "coque souple", "motif": "un visuel Dy Rodeo", "accroche": "Votre visuel préféré, au dos du téléphone.", "description": "Une coque souple aux bords relevés, qui reprend les visuels de la collection. Choisissez votre modèle de téléphone avant d’ajouter au panier.", "details": [["Matière", "Silicone souple"], ["Protection", "Bords relevés"], ["Marquage", "Impression mate"], ["Entretien", "Chiffon humide"]], "choix": "Modèle de téléphone", "couleurs": [
+    {"id": "tour", "nom": "Wild Tour", "teinte": "#2c2c2e", "tailles": {"iPhone 15": 6, "iPhone 16": 4, "Galaxy S24": 7, "Galaxy S25": 7}},
+    {"id": "bandana", "nom": "Bandana rouge", "teinte": "#A81F2A", "tailles": {"iPhone 15": 5, "iPhone 16": 5, "Galaxy S24": 6, "Galaxy S25": 7}},
+    {"id": "flammes", "nom": "Flammes", "teinte": "#D9571F", "tailles": {"iPhone 15": 4, "iPhone 16": 3, "Galaxy S24": 4, "Galaxy S25": 3}},
+    {"id": "desert", "nom": "Désert", "teinte": "#EFE4D0", "tailles": {"iPhone 15": 3, "iPhone 16": 3, "Galaxy S24": 6, "Galaxy S25": 7}}
+  ]},
+  {"id": "bracelet-perles", "nom": "Bracelet Lettres", "format": "Perles et lettres", "collection": "collection-privee", "categorie": "Accessoires", "prix": 79, "seo": "perles et lettres", "motif": "le nom Dy Rodeo en perles à lettres", "accroche": "Sept lettres et dix-neuf perles.", "description": "Des perles rondes et sept cubes qui épellent Dy Rodeo, montés sur un fil élastique. Il se porte seul ou en accumulation.", "details": [["Matière", "Perles, fil élastique"], ["Taille", "Unique"], ["Tour de poignet", "Jusqu’à 20 cm"], ["Entretien", "Éviter l’eau"]], "couleurs": [
+    {"id": "noir", "nom": "Noir et doré", "teinte": "#1a1a1c", "tailles": {"Unique": 12}},
+    {"id": "turquoise", "nom": "Turquoise", "teinte": "#2FA39B", "tailles": {"Unique": 21}},
+    {"id": "bois", "nom": "Bois", "teinte": "#8A5630", "tailles": {"Unique": 15}}
+  ]},
+  {"id": "bracelet-tresse", "nom": "Bracelet Lasso", "format": "Tressé, plaque gravée", "collection": "collection-privee", "categorie": "Accessoires", "prix": 119, "seo": "tressé, plaque gravée", "motif": "une tresse façon lasso et une plaque DY Rodeo", "accroche": "Une tresse de lasso et une plaque gravée.", "description": "Quatre brins façon cuir, tressés comme un lasso, et une plaque ovale gravée qui rappelle la boucle de la ceinture Rodeo.", "details": [["Matière", "Façon cuir, plaque métal"], ["Taille", "Unique"], ["Tour de poignet", "Environ 19 cm"], ["Entretien", "Éviter l’eau"]], "couleurs": [
+    {"id": "marron", "nom": "Marron et argent", "teinte": "#5E3218", "tailles": {"Unique": 21}},
+    {"id": "noir", "nom": "Noir et doré", "teinte": "#161618", "tailles": {"Unique": 10}}
+  ]},
+  {"id": "boxer", "nom": "Boxer Dy Rodeo", "format": "Ceinture à lettres", "collection": "collection-privee", "categorie": "Sous-vêtements", "prix": 99, "seo": "ceinture à lettres", "motif": "Dy Rodeo répété sur la ceinture élastique", "accroche": "Le nom qui dépasse du jean.", "description": "Un boxer long et près du corps, avec une large ceinture élastique où Dy Rodeo se répète. La version bandana reprend le motif des t-shirts.", "details": [["Matière", "Jersey extensible"], ["Coupe", "Longue, près du corps"], ["Marquage", "Ceinture tissée"], ["Entretien", "40 °C"]], "couleurs": [
+    {"id": "noir", "nom": "Noir", "teinte": "#1d1d1f", "tailles": {"S": 5, "M": 6, "L": 6, "XL": 4}},
+    {"id": "gris", "nom": "Gris", "teinte": "#A9ABAE", "tailles": {"S": 6, "M": 9, "L": 8, "XL": 2}},
+    {"id": "rouge", "nom": "Rouge", "teinte": "#A81F2A", "tailles": {"S": 4, "M": 9, "L": 8, "XL": 5}},
+    {"id": "bandana", "nom": "Bandana marine", "teinte": "#1D2F57", "tailles": {"S": 4, "M": 5, "L": 7, "XL": 4}}
+  ]},
+  {"id": "debardeur", "nom": "Débardeur Signature", "format": "Côtelé, près du corps", "collection": "collection-privee", "categorie": "Sous-vêtements", "prix": 119, "seo": "signature sur côtelé", "motif": "la signature Dy Rodeo sur la poitrine", "accroche": "Dessous l’hiver, dessus l’été.", "description": "Un débardeur côtelé près du corps, signé sur la poitrine. Il se porte sous une chemise western ouverte ou seul quand il fait chaud.", "details": [["Matière", "Maille côtelée"], ["Coupe", "Près du corps"], ["Marquage", "Impression poitrine"], ["Entretien", "40 °C"]], "couleurs": [
+    {"id": "blanc", "nom": "Blanc", "teinte": "#F0EFEB", "tailles": {"S": 5, "M": 5, "L": 6, "XL": 3}},
+    {"id": "noir", "nom": "Noir", "teinte": "#1f1f21", "tailles": {"S": 3, "M": 7, "L": 6, "XL": 3}},
+    {"id": "gris", "nom": "Gris", "teinte": "#A9ABAE", "tailles": {"S": 6, "M": 7, "L": 5, "XL": 2}}
+  ]},
+  {"id": "hoodie-essentiel", "nom": "Hoodie Essentiel", "format": "Coupe ample", "collection": "nouvelle-collection", "categorie": "Hoodies", "prix": 329, "seo": "signature brodée", "motif": "la signature dyrodeo brodée ton sur ton", "accroche": "Neuf couleurs, une signature discrète.", "description": "Une coupe ample aux épaules tombantes, une capuche croisée sans cordon et une grande poche avant. La signature dyrodeo est brodée côté cœur, assez petite pour qu’il faille s’approcher.", "details": [["Matière", "Molleton épais"], ["Coupe", "Ample, unisexe"], ["Marquage", "Broderie côté cœur"], ["Entretien", "30 °C, à l’envers"]], "couleurs": [
+    {"id": "noir", "nom": "Noir", "teinte": "#1c1c1d", "tailles": {"S": 3, "M": 7, "L": 8, "XL": 4}},
+    {"id": "beige", "nom": "Beige", "teinte": "#cdb99d", "tailles": {"S": 3, "M": 9, "L": 6, "XL": 5}},
+    {"id": "gris", "nom": "Gris", "teinte": "#b3b4b6", "tailles": {"S": 6, "M": 5, "L": 4, "XL": 2}},
+    {"id": "blanc", "nom": "Blanc", "teinte": "#f2f1ee", "tailles": {"S": 6, "M": 6, "L": 6, "XL": 2}},
+    {"id": "marron", "nom": "Marron", "teinte": "#4b2f22", "tailles": {"S": 6, "M": 7, "L": 8, "XL": 5}},
+    {"id": "marine", "nom": "Bleu marine", "teinte": "#1d2744", "tailles": {"S": 4, "M": 8, "L": 5, "XL": 3}},
+    {"id": "sauge", "nom": "Vert sauge", "teinte": "#87946f", "tailles": {"S": 6, "M": 8, "L": 8, "XL": 3}},
+    {"id": "bordeaux", "nom": "Bordeaux", "teinte": "#571a2a", "tailles": {"S": 6, "M": 7, "L": 6, "XL": 3}},
+    {"id": "rose", "nom": "Rose pastel", "teinte": "#dfa3ae", "tailles": {"S": 6, "M": 8, "L": 8, "XL": 3}}
+  ]},
+  {"id": "survetement-essentiel", "nom": "Survêtement Essentiel", "format": "Hoodie et jogging", "collection": "nouvelle-collection", "categorie": "Survêtements", "prix": 599, "seo": "hoodie et jogging", "motif": "la signature dyrodeo sur les deux pièces", "accroche": "La tenue complète, dans une seule teinte.", "description": "Un hoodie à cordon et son jogging resserré aux chevilles, dans la même couleur. La signature est brodée côté cœur et en haut de la jambe.", "details": [["Contenu", "Hoodie et jogging"], ["Matière", "Molleton"], ["Marquage", "Broderie sur les deux pièces"], ["Entretien", "30 °C, à l’envers"]], "couleurs": [
+    {"id": "noir", "nom": "Noir", "teinte": "#1c1c1d", "tailles": {"S": 5, "M": 7, "L": 8, "XL": 5}},
+    {"id": "beige", "nom": "Beige", "teinte": "#cdb99d", "tailles": {"S": 6, "M": 9, "L": 4, "XL": 4}},
+    {"id": "gris", "nom": "Gris", "teinte": "#b3b4b6", "tailles": {"S": 4, "M": 7, "L": 5, "XL": 4}},
+    {"id": "marron", "nom": "Marron", "teinte": "#4b2f22", "tailles": {"S": 3, "M": 9, "L": 7, "XL": 3}},
+    {"id": "kaki", "nom": "Kaki", "teinte": "#4c5434", "tailles": {"S": 6, "M": 8, "L": 7, "XL": 4}}
+  ]},
+  {"id": "survetement-zippe", "nom": "Survêtement zippé", "format": "Veste zippée et jogging", "collection": "nouvelle-collection", "categorie": "Survêtements", "prix": 629, "seo": "veste et jogging", "motif": "une veste à zip argenté et la signature dyrodeo", "accroche": "La version zippée, en bleu marine.", "description": "Une veste à capuche avec zip argenté sur toute la longueur, et un jogging assorti. Elle se porte ouverte sur un t-shirt ou fermée jusqu’en haut.", "details": [["Contenu", "Veste zippée et jogging"], ["Matière", "Molleton"], ["Marquage", "Broderie sur les deux pièces"], ["Entretien", "30 °C, zip fermé"]], "couleurs": [
+    {"id": "marine", "nom": "Bleu marine", "teinte": "#1d2744", "tailles": {"S": 4, "M": 7, "L": 5, "XL": 4}}
+  ]},
+  {"id": "jean-essentiel", "nom": "Jean droit Essentiel", "format": "Coupe droite", "collection": "nouvelle-collection", "categorie": "Jeans et joggings", "prix": 399, "seo": "coupe droite", "motif": "la signature dyrodeo brodée ton sur ton", "accroche": "La coupe droite, sans détour.", "description": "Une coupe droite de la hanche à la cheville, cinq poches et une petite signature au-dessus de la poche ticket. Quatre teintes, de l’ivoire au noir.", "details": [["Matière", "Denim"], ["Coupe", "Droite, taille haute"], ["Marquage", "Broderie poche"], ["Entretien", "30 °C, à l’envers, seul"]], "couleurs": [
+    {"id": "clair", "nom": "Bleu clair", "teinte": "#7ea4c9", "tailles": {"S": 3, "M": 5, "L": 7, "XL": 5}},
+    {"id": "indigo", "nom": "Indigo", "teinte": "#232d47", "tailles": {"S": 4, "M": 8, "L": 5, "XL": 4}},
+    {"id": "noir", "nom": "Noir", "teinte": "#1c1c1d", "tailles": {"S": 3, "M": 5, "L": 4, "XL": 4}},
+    {"id": "ivoire", "nom": "Ivoire", "teinte": "#ece5d3", "tailles": {"S": 3, "M": 5, "L": 8, "XL": 2}}
+  ]},
+  {"id": "jean-ample", "nom": "Jean baggy Délavé", "format": "Coupe ballon", "collection": "nouvelle-collection", "categorie": "Jeans et joggings", "prix": 449, "seo": "coupe ballon", "motif": "un délavé vintage et la signature dyrodeo", "accroche": "Ample aux genoux, resserré en bas.", "description": "Une coupe ballon qui s’élargit aux genoux avant de se resserrer à la cheville. Le délavé éclaircit les cuisses, comme sur un jean porté depuis des années.", "details": [["Matière", "Denim délavé"], ["Coupe", "Ballon"], ["Marquage", "Broderie poche"], ["Entretien", "30 °C, à l’envers, seul"]], "couleurs": [
+    {"id": "vintage", "nom": "Bleu vintage", "teinte": "#4d6f8f", "tailles": {"S": 3, "M": 9, "L": 4, "XL": 3}},
+    {"id": "gris", "nom": "Gris", "teinte": "#b3b4b6", "tailles": {"S": 4, "M": 8, "L": 6, "XL": 3}}
+  ]},
+  {"id": "jogging-essentiel", "nom": "Jogging Essentiel", "format": "Chevilles resserrées", "collection": "nouvelle-collection", "categorie": "Jeans et joggings", "prix": 249, "seo": "signature brodée", "motif": "la signature dyrodeo brodée ton sur ton", "accroche": "Assorti au hoodie Essentiel.", "description": "Une taille élastique à cordon, des poches sur les côtés et des chevilles resserrées. La signature est brodée en haut de la jambe.", "details": [["Matière", "Molleton"], ["Coupe", "Fuselée, taille élastique"], ["Marquage", "Broderie cuisse"], ["Entretien", "30 °C, à l’envers"]], "couleurs": [
+    {"id": "noir", "nom": "Noir", "teinte": "#1c1c1d", "tailles": {"S": 3, "M": 5, "L": 5, "XL": 4}},
+    {"id": "gris", "nom": "Gris", "teinte": "#b3b4b6", "tailles": {"S": 6, "M": 5, "L": 5, "XL": 3}},
+    {"id": "kaki", "nom": "Kaki", "teinte": "#4c5434", "tailles": {"S": 3, "M": 6, "L": 4, "XL": 5}},
+    {"id": "marine", "nom": "Bleu marine", "teinte": "#1d2744", "tailles": {"S": 4, "M": 6, "L": 5, "XL": 3}}
+  ]},
+  {"id": "jogging-droit", "nom": "Jogging droit", "format": "Jambe droite", "collection": "nouvelle-collection", "categorie": "Jeans et joggings", "prix": 259, "seo": "jambe droite et cordon", "motif": "la signature dyrodeo brodée ton sur ton", "accroche": "Un jogging qui tombe comme un pantalon.", "description": "Une jambe droite sans élastique à la cheville, pour un tombé plus habillé. Taille élastique et long cordon.", "details": [["Matière", "Molleton"], ["Coupe", "Droite, taille élastique"], ["Marquage", "Broderie cuisse"], ["Entretien", "30 °C, à l’envers"]], "couleurs": [
+    {"id": "beige", "nom": "Beige", "teinte": "#cdb99d", "tailles": {"S": 5, "M": 6, "L": 4, "XL": 2}}
+  ]},
+  {"id": "jogging-oversize", "nom": "Jogging oversize", "format": "Jambe très large", "collection": "nouvelle-collection", "categorie": "Jeans et joggings", "prix": 269, "seo": "jambe très large", "motif": "la signature dyrodeo brodée ton sur ton", "accroche": "Large, lourd, confortable.", "description": "Une jambe très large qui s’affaisse sur la chaussure, avec une taille élastique et un long cordon.", "details": [["Matière", "Molleton épais"], ["Coupe", "Très large"], ["Marquage", "Broderie cuisse"], ["Entretien", "30 °C, à l’envers"]], "couleurs": [
+    {"id": "marron", "nom": "Marron", "teinte": "#4b2f22", "tailles": {"S": 5, "M": 7, "L": 5, "XL": 5}}
+  ]},
+  {"id": "chemise-lin", "nom": "Chemise en lin", "format": "Col classique", "collection": "nouvelle-collection", "categorie": "Classiques", "prix": 349, "seo": "col classique", "motif": "la signature dyrodeo brodée ton sur ton", "accroche": "Blanche, légère, à peine froissée.", "description": "Une chemise en lin à col classique et poignets boutonnés. Elle se porte rentrée, ou ouverte sur un débardeur.", "details": [["Matière", "Lin"], ["Coupe", "Droite"], ["Marquage", "Broderie côté cœur"], ["Entretien", "30 °C, repassage humide"]], "couleurs": [
+    {"id": "blanc", "nom": "Blanc", "teinte": "#f2f1ee", "tailles": {"S": 3, "M": 7, "L": 7, "XL": 4}}
+  ]},
+  {"id": "polo-maille", "nom": "Polo en maille", "format": "Maille torsadée", "collection": "nouvelle-collection", "categorie": "Classiques", "prix": 299, "seo": "maille torsadée", "motif": "la signature dyrodeo brodée ton sur ton", "accroche": "Un polo d’été en maille ajourée.", "description": "Des torsades fines sur toute la hauteur, un col souple sans patte apparente et des manches courtes bordées de côtes.", "details": [["Matière", "Maille de coton"], ["Coupe", "Droite"], ["Marquage", "Broderie côté cœur"], ["Entretien", "À la main, séchage à plat"]], "couleurs": [
+    {"id": "creme", "nom": "Crème", "teinte": "#e9ddc4", "tailles": {"S": 4, "M": 7, "L": 7, "XL": 2}}
+  ]},
+  {"id": "pull-col-zippe", "nom": "Pull à col zippé", "format": "Col montant", "collection": "nouvelle-collection", "categorie": "Classiques", "prix": 379, "seo": "col montant", "motif": "la signature dyrodeo brodée ton sur ton", "accroche": "Le col se ferme quand le vent se lève.", "description": "Un pull à col montant avec un zip court, en maille unie. Bords côtelés à la taille et aux poignets.", "details": [["Matière", "Maille"], ["Coupe", "Droite"], ["Marquage", "Broderie côté cœur"], ["Entretien", "À la main, séchage à plat"]], "couleurs": [
+    {"id": "beige", "nom": "Beige", "teinte": "#cdb99d", "tailles": {"S": 6, "M": 5, "L": 7, "XL": 5}}
+  ]},
+  {"id": "col-roule", "nom": "Pull à col roulé", "format": "Maille fine", "collection": "nouvelle-collection", "categorie": "Classiques", "prix": 349, "seo": "maille fine et signature", "motif": "la signature dyrodeo brodée ton sur ton", "accroche": "Le col roulé noir, tout simplement.", "description": "Une maille fine et unie, un col roulé qui se replie une fois. Il se glisse sous le blazer ou le manteau.", "details": [["Matière", "Maille fine"], ["Coupe", "Près du corps"], ["Marquage", "Broderie côté cœur"], ["Entretien", "À la main, séchage à plat"]], "couleurs": [
+    {"id": "noir", "nom": "Noir", "teinte": "#1c1c1d", "tailles": {"S": 6, "M": 5, "L": 6, "XL": 5}}
+  ]},
+  {"id": "cardigan", "nom": "Cardigan boutonné", "format": "Deux poches", "collection": "nouvelle-collection", "categorie": "Classiques", "prix": 429, "seo": "deux poches", "motif": "la signature dyrodeo brodée ton sur ton", "accroche": "Cinq boutons et deux poches.", "description": "Un cardigan à col V avec cinq boutons et deux poches plaquées, en maille épaisse. Il remplace une veste à la mi-saison.", "details": [["Matière", "Maille épaisse"], ["Coupe", "Droite"], ["Marquage", "Broderie côté cœur"], ["Entretien", "À la main, séchage à plat"]], "couleurs": [
+    {"id": "marine", "nom": "Bleu marine", "teinte": "#1d2744", "tailles": {"S": 4, "M": 6, "L": 5, "XL": 4}}
+  ]},
+  {"id": "pantalon-habille", "nom": "Pantalon habillé", "format": "À pinces", "collection": "nouvelle-collection", "categorie": "Classiques", "prix": 379, "seo": "coupe à pinces", "motif": "deux pinces et un pli marqué", "accroche": "Deux pinces, un pli, rien d’autre.", "description": "Un pantalon à pinces avec un pli marqué sur toute la jambe. Il va avec le blazer comme avec le hoodie Essentiel.", "details": [["Matière", "Toile habillée"], ["Coupe", "Droite, à pinces"], ["Marquage", "Étiquette intérieure"], ["Entretien", "30 °C, repassage doux"]], "mesures": [["Taille", 36, 39, 42, 45], ["Entrejambe", 76, 78, 80, 81]], "couleurs": [
+    {"id": "beige", "nom": "Beige", "teinte": "#cdb99d", "tailles": {"S": 6, "M": 8, "L": 8, "XL": 2}}
+  ]},
+  {"id": "veste-daim", "nom": "Veste en daim", "format": "Coupe bomber", "collection": "nouvelle-collection", "categorie": "Classiques", "prix": 899, "seo": "coupe bomber", "motif": "la signature dyrodeo brodée ton sur ton", "accroche": "Un bomber qui se patine avec le temps.", "description": "Une veste courte en daim, zip métallique et bords côtelés. Deux poches passepoilées et une doublure unie.", "details": [["Matière", "Daim"], ["Coupe", "Bomber"], ["Marquage", "Broderie côté cœur"], ["Entretien", "Brosse à daim"]], "couleurs": [
+    {"id": "marron", "nom": "Marron", "teinte": "#4b2f22", "tailles": {"S": 5, "M": 6, "L": 7, "XL": 2}}
+  ]},
+  {"id": "blazer", "nom": "Blazer Dy Rodeo", "format": "Un bouton", "collection": "nouvelle-collection", "categorie": "Classiques", "prix": 799, "seo": "veste à un bouton", "motif": "la signature dyrodeo brodée ton sur ton", "accroche": "Un blazer qui ne se prend pas au sérieux.", "description": "Un blazer droit à un bouton, revers crantés et poches à rabat, avec la signature dyrodeo à la place de la pochette.", "details": [["Matière", "Lainage"], ["Coupe", "Droite"], ["Marquage", "Broderie poitrine"], ["Entretien", "Nettoyage à sec"]], "couleurs": [
+    {"id": "marine", "nom": "Bleu marine", "teinte": "#1d2744", "tailles": {"S": 6, "M": 6, "L": 8, "XL": 3}}
+  ]},
+  {"id": "manteau", "nom": "Manteau long", "format": "Trois boutons", "collection": "nouvelle-collection", "categorie": "Classiques", "prix": 1199, "seo": "trois boutons, coupe droite", "motif": "trois boutons et des revers crantés", "accroche": "La pièce que l’on garde dix hivers.", "description": "Un manteau droit qui descend au genou, avec trois boutons et des revers crantés. L’étiquette dyrodeo reste à l’intérieur.", "details": [["Matière", "Lainage"], ["Coupe", "Droite, longueur genou"], ["Marquage", "Étiquette intérieure"], ["Entretien", "Nettoyage à sec"]], "mesures": [["Poitrine", 54, 57, 60, 63], ["Longueur", 104, 106, 108, 110]], "couleurs": [
+    {"id": "camel", "nom": "Camel", "teinte": "#b0854f", "tailles": {"S": 6, "M": 6, "L": 8, "XL": 4}}
+  ]},
+  {"id": "casquette-essentielle", "nom": "Casquette Essentielle", "format": "Visière courbée", "collection": "nouvelle-collection", "categorie": "Casquettes et bonnets", "prix": 139, "seo": "visière courbée", "motif": "la signature dyrodeo brodée ton sur ton", "accroche": "Six couleurs, une petite signature.", "description": "Une casquette souple à six panneaux et visière courbée, avec la signature dyrodeo brodée sur le côté du front.", "details": [["Matière", "Toile de coton"], ["Taille", "Unique, réglable"], ["Marquage", "Broderie"], ["Entretien", "À la main, eau froide"]], "couleurs": [
+    {"id": "noir", "nom": "Noir", "teinte": "#1c1c1d", "tailles": {"Unique": 11}},
+    {"id": "beige", "nom": "Beige", "teinte": "#cdb99d", "tailles": {"Unique": 11}},
+    {"id": "kaki", "nom": "Kaki", "teinte": "#4c5434", "tailles": {"Unique": 9}},
+    {"id": "marine", "nom": "Bleu marine", "teinte": "#1d2744", "tailles": {"Unique": 19}},
+    {"id": "marron", "nom": "Marron", "teinte": "#4b2f22", "tailles": {"Unique": 16}},
+    {"id": "blanc", "nom": "Blanc", "teinte": "#f2f1ee", "tailles": {"Unique": 9}}
+  ]},
+  {"id": "bonnet-cotele", "nom": "Bonnet côtelé", "format": "Large revers", "collection": "nouvelle-collection", "categorie": "Casquettes et bonnets", "prix": 119, "seo": "large revers", "motif": "la signature dyrodeo brodée sur le revers", "accroche": "De grosses côtes et un large revers.", "description": "Un bonnet court en grosses côtes, avec un large revers où la signature apparaît ton sur ton.", "details": [["Matière", "Maille côtelée"], ["Taille", "Unique"], ["Marquage", "Broderie ton sur ton"], ["Entretien", "À la main, séchage à plat"]], "couleurs": [
+    {"id": "noir", "nom": "Noir", "teinte": "#1c1c1d", "tailles": {"Unique": 19}},
+    {"id": "beige", "nom": "Beige", "teinte": "#cdb99d", "tailles": {"Unique": 17}},
+    {"id": "gris", "nom": "Gris", "teinte": "#b3b4b6", "tailles": {"Unique": 20}},
+    {"id": "marron", "nom": "Marron", "teinte": "#4b2f22", "tailles": {"Unique": 16}},
+    {"id": "kaki", "nom": "Kaki", "teinte": "#4c5434", "tailles": {"Unique": 20}},
+    {"id": "bordeaux", "nom": "Bordeaux", "teinte": "#571a2a", "tailles": {"Unique": 13}}
+  ]},
+  {"id": "ceinture-classique", "nom": "Ceinture classique", "format": "Boucle brossée", "collection": "nouvelle-collection", "categorie": "Accessoires", "prix": 199, "seo": "boucle brossée", "motif": "une boucle en métal brossé gravée dyrodeo", "accroche": "Une ceinture pour tous les jours.", "description": "Une ceinture lisse avec une boucle rectangulaire en métal brossé, gravée dyrodeo sur le bord.", "details": [["Matière", "Cuir, boucle métal"], ["Largeur", "3,5 cm"], ["Marquage", "Boucle gravée"], ["Entretien", "Chiffon sec"]], "couleurs": [
+    {"id": "noir", "nom": "Noir", "teinte": "#1c1c1d", "tailles": {"S": 3, "M": 5, "L": 6, "XL": 3}},
+    {"id": "marron", "nom": "Marron", "teinte": "#4b2f22", "tailles": {"S": 5, "M": 6, "L": 4, "XL": 3}},
+    {"id": "cognac", "nom": "Cognac", "teinte": "#a2572a", "tailles": {"S": 4, "M": 6, "L": 4, "XL": 4}}
+  ]},
+  {"id": "ceinture-tressee", "nom": "Ceinture tressée", "format": "Sans trous", "collection": "nouvelle-collection", "categorie": "Accessoires", "prix": 189, "seo": "boucle gravée", "motif": "une tresse souple et une boucle gravée dyrodeo", "accroche": "Elle s’ajuste au millimètre.", "description": "Une tresse souple sans trous : l’ardillon passe où vous voulez. L’extrémité est finie par une languette marquée dyrodeo.", "details": [["Matière", "Tresse, finitions cuir"], ["Largeur", "3,5 cm"], ["Marquage", "Boucle et languette"], ["Entretien", "Chiffon sec"]], "couleurs": [
+    {"id": "beige", "nom": "Beige", "teinte": "#cdb99d", "tailles": {"S": 5, "M": 7, "L": 4, "XL": 3}}
+  ]},
+  {"id": "ceinture-automatique", "nom": "Ceinture automatique", "format": "Boucle à cliquet", "collection": "nouvelle-collection", "categorie": "Accessoires", "prix": 229, "seo": "à cliquet", "motif": "une boucle pleine noire à cliquet", "accroche": "Un clic, et elle est à la bonne taille.", "description": "Une boucle pleine à cliquet, sans trous dans la lanière. La signature est gravée dans l’angle.", "details": [["Matière", "Cuir, boucle métal"], ["Largeur", "3,5 cm"], ["Marquage", "Boucle gravée"], ["Entretien", "Chiffon sec"]], "couleurs": [
+    {"id": "noir", "nom": "Noir", "teinte": "#1c1c1d", "tailles": {"S": 5, "M": 6, "L": 5, "XL": 5}}
+  ]},
+  {"id": "ceinture-sport", "nom": "Ceinture sport en nylon", "format": "Boucle réglable", "collection": "nouvelle-collection", "categorie": "Accessoires", "prix": 129, "seo": "réglable", "motif": "une sangle en nylon et une boucle noire réglable", "accroche": "Légère, solide, sans métal qui brille.", "description": "Une sangle en nylon épais et une boucle noire mate réglable. Elle va avec les jeans amples et les pantalons cargo.", "details": [["Matière", "Nylon"], ["Largeur", "4 cm"], ["Marquage", "Boucle et languette"], ["Entretien", "À la main"]], "couleurs": [
+    {"id": "noir", "nom": "Noir", "teinte": "#1c1c1d", "tailles": {"S": 4, "M": 7, "L": 6, "XL": 4}}
+  ]},
+  {"id": "pochette-telephone", "nom": "Pochette de téléphone", "format": "Bandoulière réglable", "collection": "nouvelle-collection", "categorie": "Accessoires", "prix": 219, "seo": "à bandoulière", "motif": "une bandoulière et la signature dyrodeo embossée", "accroche": "Le téléphone, les cartes, et c’est tout.", "description": "Une petite pochette à rabat avec bandoulière amovible, assez grande pour un téléphone et quelques cartes.", "details": [["Matière", "Cuir"], ["Fermeture", "Rabat"], ["Marquage", "Signature embossée"], ["Entretien", "Chiffon sec"]], "couleurs": [
+    {"id": "noir", "nom": "Noir", "teinte": "#1c1c1d", "tailles": {"Unique": 14}},
+    {"id": "beige", "nom": "Beige", "teinte": "#cdb99d", "tailles": {"Unique": 15}}
+  ]},
+  {"id": "etui-telephone", "nom": "Étui de téléphone", "format": "À glisser", "collection": "nouvelle-collection", "categorie": "Accessoires", "prix": 149, "seo": "à glisser", "motif": "la signature dyrodeo embossée", "accroche": "Un étui à glisser, qui se patine.", "description": "Un étui ouvert en haut, avec une encoche pour attraper le téléphone. La signature est embossée en bas.", "details": [["Matière", "Cuir"], ["Taille", "Unique"], ["Marquage", "Signature embossée"], ["Entretien", "Chiffon sec"]], "couleurs": [
+    {"id": "marron", "nom": "Marron", "teinte": "#4b2f22", "tailles": {"Unique": 16}}
+  ]},
+  {"id": "coque-silicone", "nom": "Coque silicone", "format": "Toucher mat", "collection": "nouvelle-collection", "categorie": "Accessoires", "prix": 89, "seo": "toucher mat", "motif": "la signature dyrodeo ton sur ton", "accroche": "Mate, douce, unie.", "description": "Une coque en silicone mat avec des bords relevés autour de l’appareil photo. Choisissez votre modèle de téléphone avant d’ajouter au panier.", "details": [["Matière", "Silicone"], ["Protection", "Bords relevés"], ["Marquage", "Ton sur ton"], ["Entretien", "Chiffon humide"]], "choix": "Modèle de téléphone", "couleurs": [
+    {"id": "noir", "nom": "Noir", "teinte": "#1c1c1d", "tailles": {"iPhone 15": 5, "iPhone 16": 4, "Galaxy S24": 3, "Galaxy S25": 4}},
+    {"id": "beige", "nom": "Beige", "teinte": "#cdb99d", "tailles": {"iPhone 15": 7, "iPhone 16": 7, "Galaxy S24": 3, "Galaxy S25": 5}},
+    {"id": "sauge", "nom": "Vert sauge", "teinte": "#87946f", "tailles": {"iPhone 15": 3, "iPhone 16": 3, "Galaxy S24": 4, "Galaxy S25": 4}}
+  ]},
+  {"id": "jonc-acier", "nom": "Bracelet jonc", "format": "Acier brossé", "collection": "nouvelle-collection", "categorie": "Accessoires", "prix": 129, "seo": "acier brossé", "motif": "la signature dyrodeo gravée", "accroche": "Une ligne d’acier au poignet.", "description": "Un jonc ouvert en acier brossé, gravé dyrodeo au centre. Il s’écarte légèrement pour passer le poignet.", "details": [["Matière", "Acier inoxydable"], ["Taille", "Unique"], ["Marquage", "Gravure"], ["Entretien", "Chiffon sec"]], "couleurs": [
+    {"id": "argent", "nom": "Argenté", "teinte": "#b9b9b9", "tailles": {"Unique": 11}},
+    {"id": "dore", "nom": "Doré", "teinte": "#c9a24a", "tailles": {"Unique": 9}}
+  ]},
+  {"id": "bracelet-cuir", "nom": "Bracelet cuir tressé", "format": "Fermoir aimanté", "collection": "nouvelle-collection", "categorie": "Accessoires", "prix": 119, "seo": "fermoir gravé", "motif": "un fermoir en acier gravé dyrodeo", "accroche": "Une tresse ronde et un fermoir gravé.", "description": "Une tresse ronde et un fermoir cylindrique en acier brossé, gravé dyrodeo.", "details": [["Matière", "Cuir, fermoir acier"], ["Taille", "Unique"], ["Marquage", "Fermoir gravé"], ["Entretien", "Éviter l’eau"]], "couleurs": [
+    {"id": "noir", "nom": "Noir", "teinte": "#1c1c1d", "tailles": {"Unique": 13}},
+    {"id": "marron", "nom": "Marron", "teinte": "#4b2f22", "tailles": {"Unique": 14}}
+  ]},
+  {"id": "bracelet-pierre", "nom": "Bracelet pierres", "format": "Perles rondes", "collection": "nouvelle-collection", "categorie": "Accessoires", "prix": 99, "seo": "perle en acier gravée", "motif": "des perles noires et une perle en acier gravée dyrodeo", "accroche": "Des perles noires, une seule en acier.", "description": "Des perles noires et brillantes montées sur un fil élastique, avec une perle cylindrique en acier gravée dyrodeo.", "details": [["Matière", "Pierre noire, acier"], ["Taille", "Unique"], ["Marquage", "Perle gravée"], ["Entretien", "Éviter l’eau"]], "couleurs": [
+    {"id": "noir", "nom": "Noir", "teinte": "#1c1c1d", "tailles": {"Unique": 19}}
+  ]},
+  {"id": "gourmette-acier", "nom": "Gourmette en acier", "format": "Plaque gravée", "collection": "nouvelle-collection", "categorie": "Accessoires", "prix": 159, "seo": "plaque gravée", "motif": "une plaque gravée dyrodeo", "accroche": "La gourmette, version dyrodeo.", "description": "Une chaîne à maillons plats et une plaque légèrement courbée, gravée dyrodeo. Fermoir à clip.", "details": [["Matière", "Acier inoxydable"], ["Taille", "Unique"], ["Marquage", "Plaque gravée"], ["Entretien", "Chiffon sec"]], "couleurs": [
+    {"id": "argent", "nom": "Argenté", "teinte": "#b9b9b9", "tailles": {"Unique": 14}}
+  ]},
+  {"id": "boxer-essentiel", "nom": "Boxer Essentiel", "format": "Ceinture à signature", "collection": "nouvelle-collection", "categorie": "Sous-vêtements", "prix": 89, "seo": "ceinture à signature", "motif": "la signature dyrodeo sur la ceinture", "accroche": "Quatre couleurs, une ceinture douce.", "description": "Un boxer court près du corps, avec une ceinture élastique large et la signature dyrodeo ton sur ton.", "details": [["Matière", "Jersey extensible"], ["Coupe", "Courte, près du corps"], ["Marquage", "Ceinture"], ["Entretien", "40 °C"]], "mesures": [["Taille", 33, 36, 39, 42]], "couleurs": [
+    {"id": "noir", "nom": "Noir", "teinte": "#1c1c1d", "tailles": {"S": 3, "M": 7, "L": 4, "XL": 4}},
+    {"id": "gris", "nom": "Gris", "teinte": "#b3b4b6", "tailles": {"S": 6, "M": 7, "L": 4, "XL": 4}},
+    {"id": "blanc", "nom": "Blanc", "teinte": "#f2f1ee", "tailles": {"S": 5, "M": 5, "L": 8, "XL": 4}},
+    {"id": "marine", "nom": "Bleu marine", "teinte": "#1d2744", "tailles": {"S": 4, "M": 9, "L": 5, "XL": 2}}
+  ]},
+  {"id": "chaussettes", "nom": "Chaussettes, lot de 3", "format": "Mi-hautes", "collection": "nouvelle-collection", "categorie": "Sous-vêtements", "prix": 79, "seo": "mi-hautes", "motif": "la signature dyrodeo sur la cheville", "accroche": "Une noire, une blanche, une grise.", "description": "Trois paires de chaussettes mi-hautes à côtes, une par couleur, avec la signature dyrodeo sur la tige.", "details": [["Contenu", "3 paires"], ["Matière", "Coton majoritaire"], ["Pointure", "39 à 44"], ["Entretien", "40 °C"]], "couleurs": [
+    {"id": "lot", "nom": "Noir, blanc et gris", "teinte": "#8f8f91", "tailles": {"Unique": 16}}
+  ]},
+  {"id": "debardeurs", "nom": "Débardeurs, lot de 2", "format": "Coupe droite", "collection": "nouvelle-collection", "categorie": "Sous-vêtements", "prix": 149, "seo": "lot unisexe", "motif": "la signature dyrodeo brodée ton sur ton", "accroche": "Un blanc, un noir.", "description": "Deux débardeurs unis à coupe droite, un blanc et un noir, avec la signature dyrodeo côté cœur.", "details": [["Contenu", "2 débardeurs"], ["Matière", "Jersey"], ["Marquage", "Broderie côté cœur"], ["Entretien", "40 °C"]], "mesures": [["Poitrine", 47, 50, 53, 56], ["Longueur", 68, 70, 72, 74]], "couleurs": [
+    {"id": "lot", "nom": "Noir et blanc", "teinte": "#1c1c1d", "tailles": {"S": 4, "M": 7, "L": 5, "XL": 5}}
+  ]}
+]

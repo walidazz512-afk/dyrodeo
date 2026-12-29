@@ -1,0 +1,27 @@
+{
+  "url": "https://dyrodeo.pages.dev",
+  "codeSearchConsole": "",
+  "contact": {
+    "email": "",
+    "whatsapp": "+212658205607"
+  },
+  "livraison": {
+    "frais": 35,
+    "gratuiteDes": 500,
+    "delai": "2 à 5 jours ouvrés"
+  },
+  "gestion": {
+    "seuilStock": 5,
+    "montantEleve": 1500,
+    "nuitDebut": 23,
+    "nuitFin": 6
+  },
+  "firebase": {
+    "apiKey": "AIzaSyB8US44BMcoRRIgzy8uzQzTFUPr9f6ym4U",
+    "authDomain": "dyrodeo-cc8fe.firebaseapp.com",
+    "projectId": "dyrodeo-cc8fe",
+    "storageBucket": "dyrodeo-cc8fe.firebasestorage.app",
+    "messagingSenderId": "442598064570",
+    "appId": "1:442598064570:web:c853bbbcee83b4b6eb5d83"
+  }
+}
